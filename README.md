@@ -23,11 +23,11 @@ When a car blocks our line, the [Frenet planner](src/f1tenth_race/modules/frenet
 
 Our strongest sections were the W-shaped turns at the top of the track and the S-bend. The racing line let us link those turns smoothly, and **we completed an overtake there during practice**.
 
-**We did not complete a pass in the final race.** The car slid wide as it exited the hairpin and oscillated slightly from side to side on the straights. Both problems led to frequent wall contact.
+**We did not race well in the final race.** The car slid wide as it exited the hairpin and oscillated slightly from side to side on the straights. Both problems led to frequent wall contact.
 
 During tuning, we adjusted waypoint speeds and lookahead distance. We also added steering damping and predicted the car's pose a short time ahead to account for steering delay. These adjustments did not fully resolve the oscillations.
 
-For the next test, we would lower the hairpin entry speed and wait until the steering begins to straighten before accelerating. On the straights, we would log steering commands and lateral error at several fixed speeds, then tune lookahead and damping one at a time.
+For the next test, there are multiple choices we can make. For example, we can lower the hairpin entry speed and wait until the steering begins to straighten before accelerating, or lower the acceleration at the is point. On the straights, we would log steering commands and lateral error at several fixed speeds, then tune lookahead and damping one at a time.
 
 ## Build and run on the course car
 
