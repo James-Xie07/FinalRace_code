@@ -1,0 +1,13 @@
+# f1tenth-icra-race on the race3 final_track (gym sim): our final1.csv raceline converted by make_icra_waypoints.py
+/**:
+  ros__parameters:
+    waypoint_file: "/home/truares/roboracer_ws/src/icra_ref/f1tenth-icra-race/waypoints/final1_icra.csv"
+    is_sim: true
+    plot_debug: true
+    use_sim_time: true
+    map_yaml: "/home/truares/roboracer_ws/src/race3/maps/final_track_slam.yaml"
+    trailing_gap: 1.5        # rear axle to rear axle [m] (car is 0.58 m long); was 1.0
+    trailing_p_gain: 1.0     # was 0.5
+    lateral_width_m: 0.45    # opponent this close to the raceline blocks it (car width 0.31 + margin); was 0.30
+    obs_traj_tresh: 0.45     # spliner considers such opponents too; was 0.35
+    wall_clearance: 0.50     # spline point to wall [m]; pure pursuit cuts the inside of curves

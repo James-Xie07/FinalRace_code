@@ -1,0 +1,27 @@
+#!/bin/bash
+# Record one real-car run of the race3 / ICRA stack for offline analysis.
+#
+#   bash ~/race3_ws/src/tools/record_run.sh [name]        # e.g. bodek_try1 ; Ctrl-C to stop
+#
+# Start it in its own terminal AFTER localization and the stack are up, BEFORE pressing the deadman.
+# Output: ~/race3_ws/runs/<date>_<name>/  (rosbag + copy of the params, env and the stack log if given)
+source ~/race3_ws/race3_env.sh >/dev/null 2>&1
+export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-7}
+NAME=${1:-run}
+OUT=~/race3_ws/runs/$(date +%m%d_%H%M%S)_$NAME
+mkdir -p "$OUT"
+cp ~/race3_ws/src/tools/car_*.params.yaml "$OUT"/ 2>/dev/null
+{ echo "ICRA_SECTORS=$ICRA_SECTORS"; date; } > "$OUT/env.txt"
+
+TOPICS=(
+  /pf/pose/odom /odom /scan /tf /tf_static /initialpose          # localization + sensors
+  /drive /ackermann_cmd /teleop /joy /sensors/core               # commands actually sent, deadman, VESC
+  /imu /sensors/imu /sensors/imu/raw /sensors/servo_position_command   # gyro (heading check 12-05), servo command
+  /state_machine/state /state_machine/local_waypoints            # our planner
+  /perception/obstacles
+  /planner/static_avoid/wpnts /planner/avoidance/otwpnts
+  /rosout
+)
+echo "recording to $OUT  (Ctrl-C to stop)"
+ros2 bag record -s mcap -o "$OUT/bag" "${TOPICS[@]}"
+du -sh "$OUT" | sed 's/^/saved: /'
