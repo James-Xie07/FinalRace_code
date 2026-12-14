@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pre-drive check for the race3 / ICRA stack. Read-only: subscribes for a few seconds, prints PASS/WARN/FAIL.
+"""Pre-drive check for the race3 / f1tenth_race stack. Read-only: subscribes for a few seconds, prints PASS/WARN/FAIL.
 
   source ~/race3_ws/race3_env.sh
   python3 ~/race3_ws/src/tools/car_check.py [--map MAP.yaml] [--raceline LINE.csv] [--odom /pf/pose/odom] [--secs 4]
@@ -64,7 +64,7 @@ def scan_cb(msg):
 node.create_subscription(Odometry, a.odom, odom_cb, 10)
 node.create_subscription(LaserScan, '/scan', scan_cb, 10)
 try:
-    from f1tenth_icra_race_msgs.msg import ObstacleArray
+    from f1tenth_race_msgs.msg import ObstacleArray
     from ackermann_msgs.msg import AckermannDriveStamped
 
     def obs_cb(msg):

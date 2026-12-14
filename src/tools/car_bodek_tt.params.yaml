@@ -1,7 +1,7 @@
 # bodek, LINE-ONLY test (mode timetrials): car follows bodek_v1 and ignores obstacles. Keep the track clear!
 /**:
   ros__parameters:
-    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth-icra-race/waypoints/bodek_v1_icra.csv"
+    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth_race/waypoints/bodek_v1_waypoints.csv"
     is_sim: false
     plot_debug: true
     use_sim_time: false

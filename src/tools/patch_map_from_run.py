@@ -26,7 +26,7 @@ from rclpy.serialization import deserialize_message
 from rosidl_runtime_py.utilities import get_message
 from scipy.ndimage import binary_dilation, distance_transform_edt, map_coordinates
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'f1tenth-icra-race'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'f1tenth_race'))
 from modules.scan_align import align_pose  # noqa: E402
 
 ap = argparse.ArgumentParser()

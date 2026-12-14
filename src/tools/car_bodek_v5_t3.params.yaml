@@ -1,7 +1,7 @@
-# f1tenth-icra-race on the bodek track (real car): bodek_v2 raceline (0.55 m wall clearance) (team bodek.csv tuned like final1_v6) | v4 (12-05): M-bend >= 1.23 m, S-bend >= 1.04 m radius, speeds for 3.0 m/s2 lateral (tools/relax_corner.py) | v5 (12-05): v4 geometry, speed bumps between linked corners (S-bend, right side) flattened, smooth_v5.py | t3 (12-05): every in-lane obstacle goes to the Frenet planner (overtake when any path is free)
+# f1tenth_race on the bodek track (real car): bodek_v2 raceline (0.55 m wall clearance) (team bodek.csv tuned like final1_v6) | v4 (12-05): M-bend >= 1.23 m, S-bend >= 1.04 m radius, speeds for 3.0 m/s2 lateral (tools/relax_corner.py) | v5 (12-05): v4 geometry, speed bumps between linked corners (S-bend, right side) flattened, smooth_v5.py | t3 (12-05): every in-lane obstacle goes to the Frenet planner (overtake when any path is free)
 /**:
   ros__parameters:
-    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth-icra-race/waypoints/bodek_v5_icra.csv"
+    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth_race/waypoints/bodek_v5_waypoints.csv"
     is_sim: false
     plot_debug: true
     use_sim_time: false

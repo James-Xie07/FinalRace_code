@@ -1,7 +1,7 @@
-# f1tenth-icra-race on the bodek track (real car): bodek_v2 raceline (0.55 m wall clearance) (team bodek.csv tuned like final1_v6) | v3: bottom-left S-bend relaxed to >= 0.94 m radius, >= 0.50 m from walls (tools/relax_corner.py, 12-05)
+# f1tenth_race on the bodek track (real car): bodek_v2 raceline (0.55 m wall clearance) (team bodek.csv tuned like final1_v6) | v3: bottom-left S-bend relaxed to >= 0.94 m radius, >= 0.50 m from walls (tools/relax_corner.py, 12-05)
 /**:
   ros__parameters:
-    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth-icra-race/waypoints/bodek_strike_3_icra.csv"
+    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth_race/waypoints/bodek_strike_3_waypoints.csv"
     is_sim: false
     plot_debug: true
     use_sim_time: false

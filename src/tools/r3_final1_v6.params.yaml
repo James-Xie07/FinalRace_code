@@ -1,7 +1,7 @@
-# f1tenth-icra-race on the race3 final_track (gym sim): our final1.csv raceline converted by make_icra_waypoints.py
+# f1tenth_race on the race3 final_track (gym sim): our final1.csv raceline converted by make_race_waypoints.py
 /**:
   ros__parameters:
-    waypoint_file: "/home/truares/roboracer_ws/src/icra_ref/f1tenth-icra-race/waypoints/final1_v6_icra.csv"
+    waypoint_file: "/home/truares/roboracer_ws/src/f1tenth_race/waypoints/final1_v6_waypoints.csv"
     is_sim: true
     plot_debug: true
     use_sim_time: true

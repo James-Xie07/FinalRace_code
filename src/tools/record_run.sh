@@ -1,5 +1,5 @@
 #!/bin/bash
-# Record one real-car run of the race3 / ICRA stack for offline analysis.
+# Record one real-car run of the race3 / f1tenth_race stack for offline analysis.
 #
 #   bash ~/race3_ws/src/tools/record_run.sh [name]        # e.g. bodek_try1 ; Ctrl-C to stop
 #
@@ -11,7 +11,7 @@ NAME=${1:-run}
 OUT=~/race3_ws/runs/$(date +%m%d_%H%M%S)_$NAME
 mkdir -p "$OUT"
 cp ~/race3_ws/src/tools/car_*.params.yaml "$OUT"/ 2>/dev/null
-{ echo "ICRA_SECTORS=$ICRA_SECTORS"; date; } > "$OUT/env.txt"
+{ echo "RACE_SECTORS=$RACE_SECTORS"; date; } > "$OUT/env.txt"
 
 TOPICS=(
   /pf/pose/odom /odom /scan /tf /tf_static /initialpose          # localization + sensors

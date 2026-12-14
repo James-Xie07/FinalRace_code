@@ -1,7 +1,7 @@
 # v10 MAX (12-05): M-bend and right-side corners >= 1.9 m radius (0.45 m from walls), v9 S-bend, corners 5.0 m/s2, accel/brake 4.0 -- conservative version is v9
 /**:
   ros__parameters:
-    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth-icra-race/waypoints/bodek_v10_icra.csv"
+    waypoint_file: "/home/nvidia/race3_ws/src/f1tenth_race/waypoints/bodek_v10_waypoints.csv"
     is_sim: false
     plot_debug: true
     use_sim_time: false
