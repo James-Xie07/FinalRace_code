@@ -1,7 +1,0 @@
-# race3 MPPI parameters (both simulation and car). Any mppi.* key overrides MPPIParams in race3_mppi_core.py.
-race3_mppi:
-  ros__parameters:
-    a_lat: 4.0            # raceline speed profile: corner speed = sqrt(a_lat / curvature)
-    speed_cmd_step: 2
-    mppi.max_speed: 7.0
-    mppi.a_lat: 4.0

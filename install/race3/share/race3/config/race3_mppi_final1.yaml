@@ -1,8 +1,0 @@
-# race3 MPPI following the team's tuned raceline final1_tuned (otherwise identical to race3_mppi.yaml)
-race3_mppi:
-  ros__parameters:
-    raceline_file: "/home/truares/roboracer_ws/src/race3/waypoints/final1_tuned_race3.csv"
-    a_lat: 4.0
-    speed_cmd_step: 2
-    mppi.max_speed: 6.0
-    mppi.a_lat: 4.0
