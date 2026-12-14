@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_array__type_support.cpp.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_array__type_support.cpp.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_msg__type_support.cpp.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_msg__type_support.cpp.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/ot_wpnt_array__type_support.cpp.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/ot_wpnt_array__type_support.cpp.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt__type_support.cpp.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt__type_support.cpp.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt_array__type_support.cpp.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt_array__type_support.cpp.o.d"
+  "libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_array__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_msg__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/ot_wpnt_array__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt_array__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

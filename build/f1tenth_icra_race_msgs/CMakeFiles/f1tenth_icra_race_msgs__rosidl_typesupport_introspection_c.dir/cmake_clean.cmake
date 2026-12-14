@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c.o.d"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c.o"
+  "CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c.o.d"
+  "libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.pdb"
+  "libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

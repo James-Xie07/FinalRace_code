@@ -1,0 +1,3 @@
+source;share/f1tenth_icra_race/environment/ament_prefix_path.sh
+source;share/f1tenth_icra_race/environment/path.sh
+source;share/f1tenth_icra_race/environment/pythonpath.sh

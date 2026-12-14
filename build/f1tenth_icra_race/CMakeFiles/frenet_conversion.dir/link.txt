@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfrenet_conversion.a CMakeFiles/frenet_conversion.dir/src/frenet_conversion.cpp.o
+/usr/bin/ranlib libfrenet_conversion.a
