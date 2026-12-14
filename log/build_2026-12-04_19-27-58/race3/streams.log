@@ -1,0 +1,70 @@
+[0.021s] Invoking command in '/home/nvidia/race3_ws/build/race3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake /home/nvidia/race3_ws/src/race3 -DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/race3
+[0.355s] -- The C compiler identification is GNU 13.3.0
+[0.630s] -- The CXX compiler identification is GNU 13.3.0
+[0.672s] -- Detecting C compiler ABI info
+[0.950s] -- Detecting C compiler ABI info - done
+[0.968s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.969s] -- Detecting C compile features
+[0.969s] -- Detecting C compile features - done
+[0.993s] -- Detecting CXX compiler ABI info
+[1.289s] -- Detecting CXX compiler ABI info - done
+[1.307s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.308s] -- Detecting CXX compile features
+[1.308s] -- Detecting CXX compile features - done
+[1.315s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.741s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.315s] -- Configuring done (2.2s)
+[2.323s] -- Generating done (0.0s)
+[2.323s] -- Build files have been written to: /home/nvidia/race3_ws/build/race3
+[2.335s] Invoked command in '/home/nvidia/race3_ws/build/race3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake /home/nvidia/race3_ws/src/race3 -DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/race3
+[2.338s] Invoking command in '/home/nvidia/race3_ws/build/race3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --build /home/nvidia/race3_ws/build/race3 -- -j6 -l6
+[2.434s] Invoked command in '/home/nvidia/race3_ws/build/race3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --build /home/nvidia/race3_ws/build/race3 -- -j6 -l6
+[2.463s] Invoking command in '/home/nvidia/race3_ws/build/race3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --install /home/nvidia/race3_ws/build/race3
+[2.481s] -- Install configuration: ""
+[2.482s] -- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_mppi_node.py
+[2.483s] -- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/opponent_pp.py
+[2.483s] -- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race_monitor.py
+[2.484s] -- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_common.py
+[2.485s] -- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_mppi_core.py
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_perception.py
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/launch
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/launch/race3_launch.py
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/launch/sim_race3_launch.py
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/sim_race3.yaml
+[2.487s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/race3.rviz
+[2.488s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/race3_mppi.yaml
+[2.488s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/race3_mppi_final1.yaml
+[2.489s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps
+[2.489s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track_slam.pgm
+[2.493s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track_slam.yaml
+[2.493s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track_centerline.csv
+[2.493s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track.png
+[2.493s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track.yaml
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1.csv
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v2.png
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v3.csv
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/race3_raceline.csv
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v2.csv
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v4.csv
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v6.csv
+[2.494s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v5.csv
+[2.495s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_tuned_race3.csv
+[2.495s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_tuned.csv
+[2.495s] -- Installing: /home/nvidia/race3_ws/install/race3/share/ament_index/resource_index/package_run_dependencies/race3
+[2.496s] -- Installing: /home/nvidia/race3_ws/install/race3/share/ament_index/resource_index/parent_prefix_path/race3
+[2.497s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/ament_prefix_path.sh
+[2.499s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/ament_prefix_path.dsv
+[2.499s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/path.sh
+[2.499s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/path.dsv
+[2.500s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.bash
+[2.500s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.sh
+[2.505s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.zsh
+[2.511s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.dsv
+[2.511s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/package.dsv
+[2.511s] -- Installing: /home/nvidia/race3_ws/install/race3/share/ament_index/resource_index/packages/race3
+[2.511s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/cmake/race3Config.cmake
+[2.511s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/cmake/race3Config-version.cmake
+[2.511s] -- Installing: /home/nvidia/race3_ws/install/race3/share/race3/package.xml
+[2.512s] Invoked command in '/home/nvidia/race3_ws/build/race3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --install /home/nvidia/race3_ws/build/race3

@@ -1,0 +1,662 @@
+[0.281s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'f1tenth_icra_race']
+[0.281s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['f1tenth_icra_race'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb9fa41d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffba0f8b00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffba0f8b00>>, mixin_verb=('build',))
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.375s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/nvidia/race3_ws'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extensions ['ignore', 'ignore_ament_install']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'ignore'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'ignore_ament_install'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extensions ['colcon_pkg']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'colcon_pkg'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extensions ['colcon_meta']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'colcon_meta'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extensions ['ros']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'ros'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extensions ['cmake', 'python']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'cmake'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'python'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extensions ['python_setup_py']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib) by extension 'python_setup_py'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'ignore_ament_install'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extensions ['colcon_pkg']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'colcon_pkg'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extensions ['colcon_meta']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'colcon_meta'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'ros'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extensions ['cmake', 'python']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'cmake'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'python'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extensions ['python_setup_py']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(pylib/__pycache__) by extension 'python_setup_py'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['ignore', 'ignore_ament_install']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'ignore'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'ignore_ament_install'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['colcon_pkg']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'colcon_pkg'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['colcon_meta']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'colcon_meta'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['ros']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'ros'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['cmake', 'python']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'cmake'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'python'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['python_setup_py']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'python_setup_py'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extensions ['ignore', 'ignore_ament_install']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'ignore'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'ignore_ament_install'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extensions ['colcon_pkg']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'colcon_pkg'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extensions ['colcon_meta']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'colcon_meta'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extensions ['ros']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'ros'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extensions ['cmake', 'python']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'cmake'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'python'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extensions ['python_setup_py']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1) by extension 'python_setup_py'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'ignore_ament_install'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extensions ['colcon_pkg']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'colcon_pkg'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extensions ['colcon_meta']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'colcon_meta'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extensions ['ros']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'ros'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extensions ['cmake', 'python']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'cmake'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'python'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extensions ['python_setup_py']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_115614_bodek_try1/bag) by extension 'python_setup_py'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'colcon_meta'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extensions ['ros']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'ros'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extensions ['cmake', 'python']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'cmake'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'python'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extensions ['python_setup_py']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1) by extension 'python_setup_py'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'ignore'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'ignore_ament_install'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'colcon_pkg'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extensions ['colcon_meta']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'colcon_meta'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extensions ['ros']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'ros'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extensions ['cmake', 'python']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'cmake'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'python'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extensions ['python_setup_py']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120645_bodek_try1/bag) by extension 'python_setup_py'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extensions ['ignore', 'ignore_ament_install']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'ignore'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'ignore_ament_install'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extensions ['colcon_pkg']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'colcon_pkg'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extensions ['colcon_meta']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'colcon_meta'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extensions ['ros']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'ros'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extensions ['cmake', 'python']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'cmake'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'python'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extensions ['python_setup_py']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1) by extension 'python_setup_py'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'ignore'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'ignore_ament_install'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extensions ['colcon_pkg']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'colcon_pkg'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extensions ['colcon_meta']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'colcon_meta'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extensions ['ros']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'ros'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extensions ['cmake', 'python']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'cmake'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'python'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extensions ['python_setup_py']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_120821_bodek_tt1/bag) by extension 'python_setup_py'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'ros'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extensions ['cmake', 'python']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'cmake'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'python'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extensions ['python_setup_py']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1) by extension 'python_setup_py'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'ignore'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'ignore_ament_install'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extensions ['colcon_pkg']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'colcon_pkg'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extensions ['colcon_meta']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'colcon_meta'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extensions ['ros']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'ros'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extensions ['cmake', 'python']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'cmake'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'python'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extensions ['python_setup_py']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121736_bodek_try1/bag) by extension 'python_setup_py'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'ignore'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'ignore_ament_install'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extensions ['colcon_pkg']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'colcon_pkg'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extensions ['colcon_meta']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'colcon_meta'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extensions ['ros']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'ros'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extensions ['cmake', 'python']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'cmake'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'python'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extensions ['python_setup_py']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1) by extension 'python_setup_py'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extensions ['colcon_meta']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'colcon_meta'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extensions ['ros']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'ros'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extensions ['cmake', 'python']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'cmake'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'python'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extensions ['python_setup_py']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_121850_bodek_v2_tt1/bag) by extension 'python_setup_py'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extensions ['ignore', 'ignore_ament_install']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'ignore'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'ignore_ament_install'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extensions ['colcon_pkg']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'colcon_pkg'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extensions ['colcon_meta']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'colcon_meta'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extensions ['ros']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'ros'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extensions ['cmake', 'python']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'cmake'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'python'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extensions ['python_setup_py']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu) by extension 'python_setup_py'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'ignore'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'ignore_ament_install'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extensions ['colcon_pkg']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'colcon_pkg'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extensions ['colcon_meta']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'colcon_meta'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extensions ['ros']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'ros'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extensions ['cmake', 'python']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'cmake'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'python'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extensions ['python_setup_py']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_130955_v2_tt_gpu/bag) by extension 'python_setup_py'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'colcon_meta'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extensions ['ros']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'ros'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extensions ['cmake', 'python']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'cmake'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'python'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extensions ['python_setup_py']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu) by extension 'python_setup_py'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'ignore'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'ignore_ament_install'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extensions ['colcon_pkg']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'colcon_pkg'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extensions ['colcon_meta']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'colcon_meta'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extensions ['ros']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'ros'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extensions ['cmake', 'python']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'cmake'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'python'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extensions ['python_setup_py']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131058_v2_tt_gpu/bag) by extension 'python_setup_py'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extensions ['ignore', 'ignore_ament_install']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'ignore'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'ignore_ament_install'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extensions ['colcon_pkg']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'colcon_pkg'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extensions ['colcon_meta']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'colcon_meta'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extensions ['ros']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'ros'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extensions ['cmake', 'python']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'cmake'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'python'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extensions ['python_setup_py']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1) by extension 'python_setup_py'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'ignore'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'ignore_ament_install'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extensions ['colcon_pkg']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'colcon_pkg'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extensions ['colcon_meta']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'colcon_meta'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extensions ['ros']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'ros'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extensions ['cmake', 'python']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'cmake'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'python'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extensions ['python_setup_py']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_131409_bodek_try1/bag) by extension 'python_setup_py'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extensions ['ignore', 'ignore_ament_install']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'ignore'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'ignore_ament_install'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extensions ['colcon_pkg']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'colcon_pkg'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extensions ['colcon_meta']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'colcon_meta'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extensions ['ros']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'ros'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extensions ['cmake', 'python']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'cmake'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'python'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extensions ['python_setup_py']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms) by extension 'python_setup_py'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'ignore_ament_install'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extensions ['colcon_pkg']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'colcon_pkg'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extensions ['colcon_meta']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'colcon_meta'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extensions ['ros']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'ros'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extensions ['cmake', 'python']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'cmake'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'python'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extensions ['python_setup_py']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_132607_v2_avoid_3ms/bag) by extension 'python_setup_py'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extensions ['ignore', 'ignore_ament_install']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'ignore'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'ignore_ament_install'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extensions ['colcon_pkg']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'colcon_pkg'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extensions ['colcon_meta']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'colcon_meta'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extensions ['ros']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'ros'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extensions ['cmake', 'python']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'cmake'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'python'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extensions ['python_setup_py']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms) by extension 'python_setup_py'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'ignore_ament_install'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extensions ['colcon_pkg']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'colcon_pkg'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extensions ['colcon_meta']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'colcon_meta'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extensions ['ros']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'ros'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extensions ['cmake', 'python']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'cmake'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'python'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extensions ['python_setup_py']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_133003_v2_avoid_4ms/bag) by extension 'python_setup_py'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extensions ['ignore', 'ignore_ament_install']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'ignore'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'ignore_ament_install'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extensions ['colcon_pkg']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'colcon_pkg'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extensions ['colcon_meta']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'colcon_meta'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extensions ['ros']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'ros'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extensions ['cmake', 'python']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'cmake'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'python'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extensions ['python_setup_py']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms) by extension 'python_setup_py'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'ignore'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'ignore_ament_install'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extensions ['colcon_pkg']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'colcon_pkg'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extensions ['colcon_meta']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'colcon_meta'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extensions ['ros']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'ros'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extensions ['cmake', 'python']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'cmake'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'python'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extensions ['python_setup_py']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_151536_phantomfix_4ms/bag) by extension 'python_setup_py'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extensions ['ignore', 'ignore_ament_install']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'ignore'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'ignore_ament_install'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extensions ['colcon_pkg']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'colcon_pkg'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extensions ['colcon_meta']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'colcon_meta'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extensions ['ros']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'ros'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extensions ['cmake', 'python']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'cmake'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'python'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extensions ['python_setup_py']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms) by extension 'python_setup_py'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'ignore'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'ignore_ament_install'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extensions ['colcon_pkg']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'colcon_pkg'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extensions ['colcon_meta']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'colcon_meta'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extensions ['ros']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'ros'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extensions ['cmake', 'python']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'cmake'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'python'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extensions ['python_setup_py']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165151_phantomfix_4ms/bag) by extension 'python_setup_py'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extensions ['ignore', 'ignore_ament_install']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'ignore'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'ignore_ament_install'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extensions ['colcon_pkg']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'colcon_pkg'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extensions ['colcon_meta']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'colcon_meta'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extensions ['ros']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'ros'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extensions ['cmake', 'python']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'cmake'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'python'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extensions ['python_setup_py']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms) by extension 'python_setup_py'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'ignore'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'ignore_ament_install'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extensions ['colcon_pkg']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'colcon_pkg'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extensions ['colcon_meta']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'colcon_meta'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extensions ['ros']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'ros'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extensions ['cmake', 'python']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'cmake'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'python'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extensions ['python_setup_py']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_165607_phantomfix_6ms/bag) by extension 'python_setup_py'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extensions ['ignore', 'ignore_ament_install']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'ignore'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'ignore_ament_install'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extensions ['colcon_pkg']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'colcon_pkg'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extensions ['colcon_meta']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'colcon_meta'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extensions ['ros']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'ros'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extensions ['cmake', 'python']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'cmake'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'python'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extensions ['python_setup_py']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms) by extension 'python_setup_py'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'ignore'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extensions ['colcon_pkg']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'colcon_pkg'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extensions ['colcon_meta']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'colcon_meta'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extensions ['ros']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'ros'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extensions ['cmake', 'python']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'cmake'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'python'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extensions ['python_setup_py']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_192216_ppd_4ms/bag) by extension 'python_setup_py'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extensions ['ignore', 'ignore_ament_install']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'ignore'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'ignore_ament_install'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extensions ['colcon_pkg']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'colcon_pkg'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extensions ['colcon_meta']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'colcon_meta'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extensions ['ros']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'ros'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extensions ['cmake', 'python']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'cmake'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'python'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extensions ['python_setup_py']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms) by extension 'python_setup_py'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extensions ['ignore', 'ignore_ament_install']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'ignore'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'ignore_ament_install'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extensions ['colcon_pkg']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'colcon_pkg'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extensions ['colcon_meta']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'colcon_meta'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extensions ['ros']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'ros'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extensions ['cmake', 'python']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'cmake'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'python'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extensions ['python_setup_py']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(runs/1205_193301_ppd_4ms/bag) by extension 'python_setup_py'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extensions ['ignore', 'ignore_ament_install']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extension 'ignore'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extension 'ignore_ament_install'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extensions ['colcon_pkg']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extension 'colcon_pkg'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extensions ['colcon_meta']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extension 'colcon_meta'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extensions ['ros']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth-icra-race) by extension 'ros'
+[0.494s] DEBUG:colcon.colcon_core.package_identification:Package 'src/f1tenth-icra-race' with type 'ros.ament_cmake' and name 'f1tenth_icra_race'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extension 'ignore'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extension 'ignore_ament_install'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extensions ['colcon_pkg']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extension 'colcon_pkg'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extensions ['colcon_meta']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extension 'colcon_meta'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extensions ['ros']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/f1tenth_icra_race_msgs) by extension 'ros'
+[0.496s] DEBUG:colcon.colcon_core.package_identification:Package 'src/f1tenth_icra_race_msgs' with type 'ros.ament_cmake' and name 'f1tenth_icra_race_msgs'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extensions ['ignore', 'ignore_ament_install']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extension 'ignore'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extension 'ignore_ament_install'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extensions ['colcon_pkg']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extension 'colcon_pkg'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extensions ['colcon_meta']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extension 'colcon_meta'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extensions ['ros']
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/race3) by extension 'ros'
+[0.499s] DEBUG:colcon.colcon_core.package_identification:Package 'src/race3' with type 'ros.ament_cmake' and name 'race3'
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extensions ['ignore', 'ignore_ament_install']
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'ignore'
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'ignore_ament_install'
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extensions ['colcon_pkg']
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'colcon_pkg'
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extensions ['colcon_meta']
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'colcon_meta'
+[0.500s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extensions ['ros']
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'ros'
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extensions ['cmake', 'python']
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'cmake'
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'python'
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extensions ['python_setup_py']
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools) by extension 'python_setup_py'
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.501s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'ignore'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'ignore_ament_install'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extensions ['colcon_pkg']
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'colcon_pkg'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extensions ['colcon_meta']
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'colcon_meta'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extensions ['ros']
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'ros'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extensions ['cmake', 'python']
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'cmake'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'python'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extensions ['python_setup_py']
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(src/tools/__pycache__) by extension 'python_setup_py'
+[0.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.545s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'f1tenth_icra_race_msgs' in 'src/f1tenth_icra_race_msgs'
+[0.545s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'race3' in 'src/race3'
+[0.546s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.546s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.556s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/nvidia/race3_ws/install
+[0.558s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 26 installed packages in /home/nvidia/f1tenth_ws/install
+[0.560s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/nvidia/f1tenth_ws/src/install
+[0.562s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/nvidia/ws_stage1/install
+[0.563s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install
+[0.566s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 320 installed packages in /opt/ros/jazzy
+[0.567s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'cmake_args' from command line to 'None'
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'cmake_target' from command line to 'None'
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'cmake_clean_cache' from command line to 'False'
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'cmake_clean_first' from command line to 'False'
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'cmake_force_configure' from command line to 'False'
+[0.669s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'ament_cmake_args' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'catkin_cmake_args' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'f1tenth_icra_race' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.670s] DEBUG:colcon.colcon_core.verb:Building package 'f1tenth_icra_race' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nvidia/race3_ws/install/f1tenth_icra_race', 'merge_install': False, 'path': '/home/nvidia/race3_ws/src/f1tenth-icra-race', 'symlink_install': False, 'test_result_base': None}
+[0.670s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.672s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.673s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/nvidia/race3_ws/src/f1tenth-icra-race' with build type 'ament_cmake'
+[0.673s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/nvidia/race3_ws/src/f1tenth-icra-race'
+[0.678s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.679s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.679s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race': CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/race3_ws/install/race3:/home/nvidia/race3_ws/install/f1tenth_icra_race:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/race3_ws/pylib:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v2/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/nvidia/race3_ws/build/f1tenth_icra_race -- -j6 -l6
+[1.822s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race' returned '0': CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/race3_ws/install/race3:/home/nvidia/race3_ws/install/f1tenth_icra_race:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/race3_ws/pylib:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v2/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/nvidia/race3_ws/build/f1tenth_icra_race -- -j6 -l6
+[1.850s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race': CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/race3_ws/install/race3:/home/nvidia/race3_ws/install/f1tenth_icra_race:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/race3_ws/pylib:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v2/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/nvidia/race3_ws/build/f1tenth_icra_race
+[1.991s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(f1tenth_icra_race)
+[1.999s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race' for CMake module files
+[2.002s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race' for CMake config files
+[2.004s] Level 1:colcon.colcon_core.shell:create_environment_hook('f1tenth_icra_race', 'cmake_prefix_path')
+[2.005s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/cmake_prefix_path.ps1'
+[2.006s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/cmake_prefix_path.dsv'
+[2.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/cmake_prefix_path.sh'
+[2.011s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib'
+[2.011s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race' returned '0': CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/race3_ws/install/race3:/home/nvidia/race3_ws/install/f1tenth_icra_race:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/race3_ws/pylib:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v2:/home/nvidia/f1tenth_ws/install/final_race_xie_v2/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1_race3:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1_race3/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_lubha_v1:/home/nvidia/f1tenth_ws/install/final_race_lubha_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/nvidia/race3_ws/build/f1tenth_icra_race
+[2.012s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/bin'
+[2.012s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/pkgconfig/f1tenth_icra_race.pc'
+[2.012s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages'
+[2.013s] Level 1:colcon.colcon_core.shell:create_environment_hook('f1tenth_icra_race', 'pythonpath')
+[2.013s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/pythonpath.ps1'
+[2.014s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/pythonpath.dsv'
+[2.015s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/pythonpath.sh'
+[2.016s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/bin'
+[2.017s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.ps1'
+[2.019s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.dsv'
+[2.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.sh'
+[2.021s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.bash'
+[2.022s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.zsh'
+[2.023s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/nvidia/race3_ws/install/f1tenth_icra_race/share/colcon-core/packages/f1tenth_icra_race)
+[2.025s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(f1tenth_icra_race)
+[2.025s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race' for CMake module files
+[2.026s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race' for CMake config files
+[2.027s] Level 1:colcon.colcon_core.shell:create_environment_hook('f1tenth_icra_race', 'cmake_prefix_path')
+[2.027s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/cmake_prefix_path.ps1'
+[2.028s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/cmake_prefix_path.dsv'
+[2.029s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/cmake_prefix_path.sh'
+[2.031s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib'
+[2.031s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/bin'
+[2.031s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/pkgconfig/f1tenth_icra_race.pc'
+[2.032s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages'
+[2.032s] Level 1:colcon.colcon_core.shell:create_environment_hook('f1tenth_icra_race', 'pythonpath')
+[2.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/pythonpath.ps1'
+[2.034s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/pythonpath.dsv'
+[2.035s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/hook/pythonpath.sh'
+[2.037s] Level 1:colcon.colcon_core.environment:checking '/home/nvidia/race3_ws/install/f1tenth_icra_race/bin'
+[2.037s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.ps1'
+[2.038s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.dsv'
+[2.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.sh'
+[2.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.bash'
+[2.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.zsh'
+[2.042s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/nvidia/race3_ws/install/f1tenth_icra_race/share/colcon-core/packages/f1tenth_icra_race)
+[2.042s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.043s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.043s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.043s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.045s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.046s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/nvidia/race3_ws/install/local_setup.ps1'
+[2.048s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/nvidia/race3_ws/install/_local_setup_util_ps1.py'
+[2.051s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/nvidia/race3_ws/install/setup.ps1'
+[2.056s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/nvidia/race3_ws/install/local_setup.sh'
+[2.058s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/nvidia/race3_ws/install/_local_setup_util_sh.py'
+[2.059s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/nvidia/race3_ws/install/setup.sh'
+[2.063s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/nvidia/race3_ws/install/local_setup.bash'
+[2.064s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/nvidia/race3_ws/install/setup.bash'
+[2.069s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/nvidia/race3_ws/install/local_setup.zsh'
+[2.070s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/nvidia/race3_ws/install/setup.zsh'

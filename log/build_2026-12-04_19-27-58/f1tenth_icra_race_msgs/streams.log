@@ -1,0 +1,380 @@
+[0.037s] Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake /home/nvidia/race3_ws/src/f1tenth_icra_race_msgs -DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs
+[0.374s] -- The C compiler identification is GNU 13.3.0
+[0.624s] -- The CXX compiler identification is GNU 13.3.0
+[0.687s] -- Detecting C compiler ABI info
+[0.931s] -- Detecting C compiler ABI info - done
+[0.971s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.971s] -- Detecting C compile features
+[0.971s] -- Detecting C compile features - done
+[0.989s] -- Detecting CXX compiler ABI info
+[1.231s] -- Detecting CXX compiler ABI info - done
+[1.246s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.246s] -- Detecting CXX compile features
+[1.248s] -- Detecting CXX compile features - done
+[1.270s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.718s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.073s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.226s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.278s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.343s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.399s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.517s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.587s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[4.030s] -- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[5.837s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.511s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.540s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[6.904s] -- Found PythonExtra: /usr/bin/python3  
+[8.064s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[8.257s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[8.267s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[8.339s] -- Added test 'lint_cmake' to check CMake code style
+[8.340s] -- Added test 'xmllint' to check XML markup files
+[8.347s] -- Configuring done (8.2s)
+[8.424s] -- Generating done (0.1s)
+[8.446s] -- Build files have been written to: /home/nvidia/race3_ws/build/f1tenth_icra_race_msgs
+[8.475s] Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake /home/nvidia/race3_ws/src/f1tenth_icra_race_msgs -DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs
+[8.475s] Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --build /home/nvidia/race3_ws/build/f1tenth_icra_race_msgs -- -j6 -l6
+[8.579s] [  1%] Generating Rust code for ROS interfaces
+[9.307s] [  1%] Built target f1tenth_icra_race_msgs__rs
+[9.391s] [  1%] Built target ament_cmake_python_copy_f1tenth_icra_race_msgs
+[9.461s] [  2%] Generating type hashes for ROS interfaces
+[10.181s] [  2%] Built target f1tenth_icra_race_msgs__rosidl_generator_type_description
+[10.760s] running egg_info
+[10.819s] creating f1tenth_icra_race_msgs.egg-info
+[10.819s] writing f1tenth_icra_race_msgs.egg-info/PKG-INFO
+[10.819s] writing dependency_links to f1tenth_icra_race_msgs.egg-info/dependency_links.txt
+[10.819s] writing top-level names to f1tenth_icra_race_msgs.egg-info/top_level.txt
+[10.819s] writing manifest file 'f1tenth_icra_race_msgs.egg-info/SOURCES.txt'
+[10.980s] reading manifest file 'f1tenth_icra_race_msgs.egg-info/SOURCES.txt'
+[10.982s] writing manifest file 'f1tenth_icra_race_msgs.egg-info/SOURCES.txt'
+[11.079s] [  2%] Built target ament_cmake_python_build_f1tenth_icra_race_msgs_egg
+[11.138s] [  4%] Generating C++ code for ROS interfaces
+[12.539s] [  4%] Built target f1tenth_icra_race_msgs__cpp
+[12.560s] [  5%] Generating C code for ROS interfaces
+[14.110s] [  6%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__description.c.o
+[14.224s] [  8%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c.o
+[14.278s] [  9%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__description.c.o
+[14.353s] [ 10%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__functions.c.o
+[14.450s] [ 12%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c.o
+[14.503s] [ 13%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt__description.c.o
+[14.570s] [ 14%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt__functions.c.o
+[14.692s] [ 16%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c.o
+[14.767s] [ 17%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__description.c.o
+[14.863s] [ 18%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__functions.c.o
+[14.969s] [ 20%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c.o
+[15.050s] [ 21%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__functions.c.o
+[15.204s] [ 22%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__description.c.o
+[15.303s] [ 24%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c.o
+[15.418s] [ 25%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__functions.c.o
+[15.514s] [ 26%] Linking C shared library libf1tenth_icra_race_msgs__rosidl_generator_c.so
+[15.585s] [ 26%] Built target f1tenth_icra_race_msgs__rosidl_generator_c
+[15.603s] [ 28%] Generating C type support for eProsima Fast-RTPS
+[16.687s] [ 29%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support_c.cpp.o
+[17.612s] [ 30%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support_c.cpp.o
+[18.451s] [ 32%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support_c.cpp.o
+[19.317s] [ 33%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support_c.cpp.o
+[20.137s] [ 34%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support_c.cpp.o
+[21.022s] [ 36%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.so
+[21.165s] [ 36%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c
+[21.188s] [ 37%] Generating C++ type support dispatch for ROS interfaces
+[22.012s] [ 38%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/obstacle_array__type_support.cpp.o
+[22.585s] [ 40%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/obstacle_msg__type_support.cpp.o
+[23.126s] [ 41%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/ot_wpnt_array__type_support.cpp.o
+[23.652s] [ 42%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/wpnt__type_support.cpp.o
+[24.173s] [ 44%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/wpnt_array__type_support.cpp.o
+[24.704s] [ 45%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_cpp.so
+[24.790s] [ 45%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_cpp
+[24.808s] [ 46%] Generating C++ introspection for ROS interfaces
+[25.743s] [ 48%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.cpp.o
+[26.402s] [ 49%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.cpp.o
+[27.016s] [ 50%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.cpp.o
+[27.555s] [ 52%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.cpp.o
+[28.175s] [ 53%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.cpp.o
+[28.739s] [ 54%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.so
+[28.912s] [ 54%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp
+[28.929s] [ 56%] Generating C type support dispatch for ROS interfaces
+[29.711s] [ 57%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/obstacle_array__type_support.cpp.o
+[29.794s] [ 58%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/wpnt__type_support.cpp.o
+[29.882s] [ 60%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/wpnt_array__type_support.cpp.o
+[29.968s] [ 61%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/ot_wpnt_array__type_support.cpp.o
+[30.045s] [ 62%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/obstacle_msg__type_support.cpp.o
+[30.116s] [ 64%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_c.so
+[30.193s] [ 64%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_c
+[30.215s] [ 65%] Generating C introspection for ROS interfaces
+[31.163s] [ 66%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c.o
+[31.286s] [ 68%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c.o
+[31.375s] [ 69%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c.o
+[31.462s] [ 70%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c.o
+[31.551s] [ 72%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c.o
+[31.637s] [ 73%] Linking C shared library libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so
+[31.728s] [ 73%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c
+[31.751s] [ 74%] Generating C++ type support for eProsima Fast-RTPS
+[32.890s] [ 76%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_array__type_support.cpp.o
+[33.825s] [ 77%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt_array__type_support.cpp.o
+[34.693s] [ 78%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt__type_support.cpp.o
+[35.531s] [ 80%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/ot_wpnt_array__type_support.cpp.o
+[36.440s] [ 81%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_msg__type_support.cpp.o
+[37.277s] [ 82%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so
+[37.433s] [ 82%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp
+[37.470s] [ 82%] Built target f1tenth_icra_race_msgs
+[37.509s] [ 84%] Generating Python code for ROS interfaces
+[39.160s] [ 84%] Built target f1tenth_icra_race_msgs__py
+[39.218s] [ 85%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_obstacle_array_s.c.o
+[39.513s] [ 86%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_wpnt_array_s.c.o
+[39.744s] [ 88%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_wpnt_s.c.o
+[39.972s] [ 89%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_ot_wpnt_array_s.c.o
+[40.244s] [ 90%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_obstacle_msg_s.c.o
+[40.525s] [ 92%] Linking C shared library libf1tenth_icra_race_msgs__rosidl_generator_py.so
+[40.649s] [ 92%] Built target f1tenth_icra_race_msgs__rosidl_generator_py
+[40.701s] [ 93%] Building C object CMakeFiles/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[40.915s] [ 94%] Linking C shared module rosidl_generator_py/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so
+[40.976s] [ 94%] Built target f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c
+[41.015s] [ 96%] Building C object CMakeFiles/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_c.c.o
+[41.198s] [ 97%] Linking C shared module rosidl_generator_py/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so
+[41.254s] [ 97%] Built target f1tenth_icra_race_msgs_s__rosidl_typesupport_c
+[41.301s] [ 98%] Building C object CMakeFiles/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_introspection_c.c.o
+[41.493s] [100%] Linking C shared module rosidl_generator_py/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so
+[41.544s] [100%] Built target f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c
+[41.569s] Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --build /home/nvidia/race3_ws/build/f1tenth_icra_race_msgs -- -j6 -l6
+[41.571s] Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --install /home/nvidia/race3_ws/build/f1tenth_icra_race_msgs
+[41.591s] -- Install configuration: ""
+[41.591s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/rosidl_interfaces/f1tenth_icra_race_msgs
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleArray.json
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleMsg.json
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/OTWpntArray.json
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/Wpnt.json
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/WpntArray.json
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_array.h
+[41.592s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_generator_c__visibility_control.h
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/ot_wpnt_array.h
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_msg.h
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt_array.h
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.h
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__functions.c
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.h
+[41.593s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__struct.h
+[41.594s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__functions.c
+[41.594s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c
+[41.594s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__functions.h
+[41.594s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__struct.h
+[41.594s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__description.c
+[41.595s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__functions.h
+[41.595s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__description.c
+[41.596s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__functions.c
+[41.596s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__struct.h
+[41.597s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c
+[41.597s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c
+[41.598s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__functions.h
+[41.599s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c
+[41.599s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.h
+[41.600s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__struct.h
+[41.600s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c
+[41.600s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__functions.c
+[41.601s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__description.c
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__description.c
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__description.c
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__functions.h
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__struct.h
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__functions.h
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__functions.c
+[41.607s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.h
+[41.608s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.h
+[41.608s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt.h
+[41.608s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/library_path.sh
+[41.608s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/library_path.dsv
+[41.608s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_c.so
+[41.608s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_c.so" to ""
+[41.608s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs
+[41.608s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg
+[41.608s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[41.609s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail
+[41.609s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_fastrtps_c.h
+[41.609s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_c.h
+[41.609s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_fastrtps_c.h
+[41.609s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_fastrtps_c.h
+[41.609s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_fastrtps_c.h
+[41.609s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.so
+[41.609s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[41.609s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs
+[41.610s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg
+[41.610s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_msg.hpp
+[41.610s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[41.611s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/ot_wpnt_array.hpp
+[41.611s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt.hpp
+[41.612s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail
+[41.614s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__struct.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__struct.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__traits.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__struct.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__struct.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__traits.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.hpp
+[41.615s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__traits.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__builder.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__builder.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__struct.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__builder.hpp
+[41.616s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__builder.hpp
+[41.617s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__builder.hpp
+[41.617s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__traits.hpp
+[41.623s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__traits.hpp
+[41.623s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_array.hpp
+[41.623s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt_array.hpp
+[41.623s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs
+[41.623s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg
+[41.623s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[41.623s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail
+[41.623s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_cpp.hpp
+[41.624s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_fastrtps_cpp.hpp
+[41.624s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_fastrtps_cpp.hpp
+[41.624s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[41.624s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_fastrtps_cpp.hpp
+[41.624s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps
+[41.624s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so
+[41.624s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[41.624s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs
+[41.624s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[41.625s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_introspection_c.h
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_introspection_c.h
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_introspection_c.h
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c
+[41.625s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c
+[41.626s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_introspection_c.h
+[41.626s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_introspection_c.h
+[41.626s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so
+[41.627s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so" to ""
+[41.627s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_c.so
+[41.628s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_c.so" to ""
+[41.628s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs
+[41.630s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg
+[41.631s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_introspection_cpp.hpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.cpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_introspection_cpp.hpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.cpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_introspection_cpp.hpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_introspection_cpp.hpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_introspection_cpp.hpp
+[41.631s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.cpp
+[41.632s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.cpp
+[41.632s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.cpp
+[41.632s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.so
+[41.633s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[41.634s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_cpp.so
+[41.635s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_cpp.so" to ""
+[41.635s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/pythonpath.sh
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/pythonpath.dsv
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs
+[41.639s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/__init__.py
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_c.c
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_s.c
+[41.640s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/__init__.py
+[41.641s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_ot_wpnt_array_s.c
+[41.641s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt.py
+[41.642s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_msg.py
+[41.642s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_array.py
+[41.643s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_msg_s.c
+[41.644s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_array_s.c
+[41.645s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_array_s.c
+[41.645s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_ot_wpnt_array.py
+[41.647s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_array.py
+[41.647s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[41.756s] Listing '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs'...
+[41.756s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/__init__.py'...
+[41.756s] Listing '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg'...
+[41.756s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/__init__.py'...
+[41.756s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_array.py'...
+[41.756s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_msg.py'...
+[41.757s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_ot_wpnt_array.py'...
+[41.757s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt.py'...
+[41.757s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_array.py'...
+[41.775s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so
+[41.775s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[41.775s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so
+[41.775s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[41.775s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so
+[41.776s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so" to ""
+[41.776s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_py.so
+[41.777s] -- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_py.so" to ""
+[41.778s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust
+[41.778s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src
+[41.779s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/lib.rs
+[41.779s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/msg.rs
+[41.780s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/msg
+[41.780s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/msg/rmw.rs
+[41.781s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/Cargo.toml
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/build.rs
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleArray.idl
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleMsg.idl
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/OTWpntArray.idl
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/Wpnt.idl
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/WpntArray.idl
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleArray.msg
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleMsg.msg
+[41.787s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/OTWpntArray.msg
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/Wpnt.msg
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/WpntArray.msg
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/package_run_dependencies/f1tenth_icra_race_msgs
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/parent_prefix_path/f1tenth_icra_race_msgs
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/ament_prefix_path.sh
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/ament_prefix_path.dsv
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/path.sh
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/path.dsv
+[41.788s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.bash
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.sh
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.zsh
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.dsv
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/package.dsv
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/packages/f1tenth_icra_race_msgs
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_cExport.cmake
+[41.789s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_cExport-noconfig.cmake
+[41.790s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[41.790s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[41.791s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_cppExport.cmake
+[41.791s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[41.792s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[41.793s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cExport.cmake
+[41.793s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[41.794s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cExport.cmake
+[41.795s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[41.795s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[41.796s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[41.796s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cppExport.cmake
+[41.797s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[41.798s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_pyExport.cmake
+[41.799s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_pyExport-noconfig.cmake
+[41.799s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake-extras.cmake
+[41.799s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[41.799s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[41.800s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[41.800s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[41.800s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[41.800s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[41.801s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[41.801s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgsConfig.cmake
+[41.801s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgsConfig-version.cmake
+[41.801s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/package.xml
+[41.806s] Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy /usr/bin/cmake --install /home/nvidia/race3_ws/build/f1tenth_icra_race_msgs

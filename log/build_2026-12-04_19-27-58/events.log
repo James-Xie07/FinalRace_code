@@ -1,0 +1,1380 @@
+[0.000000] (-) TimerEvent: {}
+[0.000318] (f1tenth_icra_race_msgs) JobQueued: {'identifier': 'f1tenth_icra_race_msgs', 'dependencies': OrderedDict()}
+[0.000387] (race3) JobQueued: {'identifier': 'race3', 'dependencies': OrderedDict()}
+[0.000427] (f1tenth_icra_race) JobQueued: {'identifier': 'f1tenth_icra_race', 'dependencies': OrderedDict({'f1tenth_icra_race_msgs': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs'})}
+[0.000932] (f1tenth_icra_race_msgs) JobStarted: {'identifier': 'f1tenth_icra_race_msgs'}
+[0.020823] (race3) JobStarted: {'identifier': 'race3'}
+[0.036048] (f1tenth_icra_race_msgs) JobProgress: {'identifier': 'f1tenth_icra_race_msgs', 'progress': 'cmake'}
+[0.037073] (f1tenth_icra_race_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/nvidia/race3_ws/src/f1tenth_icra_race_msgs', '-DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs'], 'cwd': '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[0.040059] (race3) JobProgress: {'identifier': 'race3', 'progress': 'cmake'}
+[0.041150] (race3) Command: {'cmd': ['/usr/bin/cmake', '/home/nvidia/race3_ws/src/race3', '-DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/race3'], 'cwd': '/home/nvidia/race3_ws/build/race3', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/race3', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[0.099286] (-) TimerEvent: {}
+[0.199593] (-) TimerEvent: {}
+[0.299931] (-) TimerEvent: {}
+[0.375038] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.375523] (race3) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.400087] (-) TimerEvent: {}
+[0.500431] (-) TimerEvent: {}
+[0.600757] (-) TimerEvent: {}
+[0.624740] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.650727] (race3) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.687333] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.692298] (race3) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.700881] (-) TimerEvent: {}
+[0.801177] (-) TimerEvent: {}
+[0.901518] (-) TimerEvent: {}
+[0.931843] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.971027] (race3) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.971438] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.971723] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.971867] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.988891] (race3) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.989418] (race3) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.989703] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.989966] (race3) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.005963] (-) TimerEvent: {}
+[1.013550] (race3) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.106143] (-) TimerEvent: {}
+[1.206497] (-) TimerEvent: {}
+[1.231151] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.246694] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.247224] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.248629] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.270290] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.308130] (-) TimerEvent: {}
+[1.309992] (race3) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.327165] (race3) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.328784] (race3) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.328980] (race3) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.336154] (race3) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.409347] (-) TimerEvent: {}
+[1.509632] (-) TimerEvent: {}
+[1.609928] (-) TimerEvent: {}
+[1.710207] (-) TimerEvent: {}
+[1.718267] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.761391] (race3) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.810348] (-) TimerEvent: {}
+[1.910642] (-) TimerEvent: {}
+[2.011219] (-) TimerEvent: {}
+[2.072721] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[2.115056] (-) TimerEvent: {}
+[2.215344] (-) TimerEvent: {}
+[2.226198] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.278714] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.315520] (-) TimerEvent: {}
+[2.335531] (race3) StdoutLine: {'line': b'-- Configuring done (2.2s)\n'}
+[2.343437] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.343727] (race3) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.343879] (race3) StdoutLine: {'line': b'-- Build files have been written to: /home/nvidia/race3_ws/build/race3\n'}
+[2.355991] (race3) CommandEnded: {'returncode': 0}
+[2.356606] (race3) JobProgress: {'identifier': 'race3', 'progress': 'build'}
+[2.358807] (race3) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nvidia/race3_ws/build/race3', '--', '-j6', '-l6'], 'cwd': '/home/nvidia/race3_ws/build/race3', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/race3', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[2.399364] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.416789] (-) TimerEvent: {}
+[2.454448] (race3) CommandEnded: {'returncode': 0}
+[2.455657] (race3) JobProgress: {'identifier': 'race3', 'progress': 'install'}
+[2.483406] (race3) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nvidia/race3_ws/build/race3'], 'cwd': '/home/nvidia/race3_ws/build/race3', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/race3', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[2.501606] (race3) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.502622] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_mppi_node.py\n'}
+[2.503438] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/opponent_pp.py\n'}
+[2.504036] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race_monitor.py\n'}
+[2.504628] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_common.py\n'}
+[2.505256] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_mppi_core.py\n'}
+[2.507201] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/lib/race3/race3_perception.py\n'}
+[2.507444] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/launch\n'}
+[2.507584] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/launch/race3_launch.py\n'}
+[2.507708] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/launch/sim_race3_launch.py\n'}
+[2.507825] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config\n'}
+[2.507955] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/sim_race3.yaml\n'}
+[2.508069] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/race3.rviz\n'}
+[2.508409] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/race3_mppi.yaml\n'}
+[2.508876] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/config/race3_mppi_final1.yaml\n'}
+[2.509347] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps\n'}
+[2.509764] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track_slam.pgm\n'}
+[2.513208] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track_slam.yaml\n'}
+[2.513886] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track_centerline.csv\n'}
+[2.514050] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track.png\n'}
+[2.514181] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/maps/final_track.yaml\n'}
+[2.514300] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints\n'}
+[2.514415] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1.csv\n'}
+[2.514527] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v2.png\n'}
+[2.514636] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v3.csv\n'}
+[2.514770] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/race3_raceline.csv\n'}
+[2.514882] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v2.csv\n'}
+[2.515033] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v4.csv\n'}
+[2.515154] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v6.csv\n'}
+[2.515263] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_v5.csv\n'}
+[2.515371] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_tuned_race3.csv\n'}
+[2.515479] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/waypoints/final1_tuned.csv\n'}
+[2.515968] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/ament_index/resource_index/package_run_dependencies/race3\n'}
+[2.516599] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/ament_index/resource_index/parent_prefix_path/race3\n'}
+[2.516844] (-) TimerEvent: {}
+[2.517341] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/ament_prefix_path.sh\n'}
+[2.517757] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[2.519844] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/ament_prefix_path.dsv\n'}
+[2.520076] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/path.sh\n'}
+[2.520212] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/environment/path.dsv\n'}
+[2.520337] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.bash\n'}
+[2.520737] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.sh\n'}
+[2.525207] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.zsh\n'}
+[2.531444] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/local_setup.dsv\n'}
+[2.531665] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/package.dsv\n'}
+[2.531803] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/ament_index/resource_index/packages/race3\n'}
+[2.531929] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/cmake/race3Config.cmake\n'}
+[2.532047] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/cmake/race3Config-version.cmake\n'}
+[2.532160] (race3) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/race3/share/race3/package.xml\n'}
+[2.532274] (race3) CommandEnded: {'returncode': 0}
+[2.563204] (race3) JobEnded: {'identifier': 'race3', 'rc': 0}
+[2.587828] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[2.618211] (-) TimerEvent: {}
+[2.718510] (-) TimerEvent: {}
+[2.818814] (-) TimerEvent: {}
+[2.919136] (-) TimerEvent: {}
+[3.019453] (-) TimerEvent: {}
+[3.119763] (-) TimerEvent: {}
+[3.220058] (-) TimerEvent: {}
+[3.320534] (-) TimerEvent: {}
+[3.421259] (-) TimerEvent: {}
+[3.521577] (-) TimerEvent: {}
+[3.623086] (-) TimerEvent: {}
+[3.723396] (-) TimerEvent: {}
+[3.823707] (-) TimerEvent: {}
+[3.924564] (-) TimerEvent: {}
+[4.024868] (-) TimerEvent: {}
+[4.031033] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[4.131057] (-) TimerEvent: {}
+[4.235158] (-) TimerEvent: {}
+[4.335454] (-) TimerEvent: {}
+[4.435775] (-) TimerEvent: {}
+[4.536058] (-) TimerEvent: {}
+[4.636359] (-) TimerEvent: {}
+[4.736656] (-) TimerEvent: {}
+[4.836949] (-) TimerEvent: {}
+[4.937250] (-) TimerEvent: {}
+[5.037552] (-) TimerEvent: {}
+[5.137887] (-) TimerEvent: {}
+[5.238177] (-) TimerEvent: {}
+[5.338716] (-) TimerEvent: {}
+[5.440100] (-) TimerEvent: {}
+[5.543085] (-) TimerEvent: {}
+[5.643382] (-) TimerEvent: {}
+[5.743670] (-) TimerEvent: {}
+[5.837422] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.843755] (-) TimerEvent: {}
+[5.943971] (-) TimerEvent: {}
+[6.044268] (-) TimerEvent: {}
+[6.144563] (-) TimerEvent: {}
+[6.244855] (-) TimerEvent: {}
+[6.345171] (-) TimerEvent: {}
+[6.445507] (-) TimerEvent: {}
+[6.511638] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.540520] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[6.545567] (-) TimerEvent: {}
+[6.651054] (-) TimerEvent: {}
+[6.755153] (-) TimerEvent: {}
+[6.855435] (-) TimerEvent: {}
+[6.904070] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[6.955576] (-) TimerEvent: {}
+[7.055878] (-) TimerEvent: {}
+[7.156189] (-) TimerEvent: {}
+[7.256482] (-) TimerEvent: {}
+[7.356781] (-) TimerEvent: {}
+[7.457092] (-) TimerEvent: {}
+[7.557378] (-) TimerEvent: {}
+[7.657702] (-) TimerEvent: {}
+[7.758060] (-) TimerEvent: {}
+[7.859153] (-) TimerEvent: {}
+[7.959445] (-) TimerEvent: {}
+[8.062174] (-) TimerEvent: {}
+[8.064226] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[8.162345] (-) TimerEvent: {}
+[8.258083] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[8.262443] (-) TimerEvent: {}
+[8.267755] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[8.339334] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[8.340811] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[8.347882] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Configuring done (8.2s)\n'}
+[8.362627] (-) TimerEvent: {}
+[8.424964] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[8.446205] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/nvidia/race3_ws/build/f1tenth_icra_race_msgs\n'}
+[8.462786] (-) TimerEvent: {}
+[8.475365] (f1tenth_icra_race_msgs) CommandEnded: {'returncode': 0}
+[8.476019] (f1tenth_icra_race_msgs) JobProgress: {'identifier': 'f1tenth_icra_race_msgs', 'progress': 'build'}
+[8.476059] (f1tenth_icra_race_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', '--', '-j6', '-l6'], 'cwd': '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[8.563075] (-) TimerEvent: {}
+[8.580110] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  1%] Generating Rust code for ROS interfaces\n'}
+[8.663100] (-) TimerEvent: {}
+[8.763472] (-) TimerEvent: {}
+[8.864895] (-) TimerEvent: {}
+[8.965205] (-) TimerEvent: {}
+[9.071075] (-) TimerEvent: {}
+[9.171371] (-) TimerEvent: {}
+[9.271666] (-) TimerEvent: {}
+[9.307621] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  1%] Built target f1tenth_icra_race_msgs__rs\n'}
+[9.371835] (-) TimerEvent: {}
+[9.391305] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_f1tenth_icra_race_msgs\n'}
+[9.461391] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  2%] Generating type hashes for ROS interfaces\n'}
+[9.471897] (-) TimerEvent: {}
+[9.572109] (-) TimerEvent: {}
+[9.672404] (-) TimerEvent: {}
+[9.775066] (-) TimerEvent: {}
+[9.875368] (-) TimerEvent: {}
+[9.975662] (-) TimerEvent: {}
+[10.075970] (-) TimerEvent: {}
+[10.181825] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  2%] Built target f1tenth_icra_race_msgs__rosidl_generator_type_description\n'}
+[10.182247] (-) TimerEvent: {}
+[10.282443] (-) TimerEvent: {}
+[10.387058] (-) TimerEvent: {}
+[10.487343] (-) TimerEvent: {}
+[10.587626] (-) TimerEvent: {}
+[10.687904] (-) TimerEvent: {}
+[10.760527] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[10.788044] (-) TimerEvent: {}
+[10.819305] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'creating f1tenth_icra_race_msgs.egg-info\n'}
+[10.819661] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'writing f1tenth_icra_race_msgs.egg-info/PKG-INFO\n'}
+[10.819808] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'writing dependency_links to f1tenth_icra_race_msgs.egg-info/dependency_links.txt\n'}
+[10.819942] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'writing top-level names to f1tenth_icra_race_msgs.egg-info/top_level.txt\n'}
+[10.820069] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"writing manifest file 'f1tenth_icra_race_msgs.egg-info/SOURCES.txt'\n"}
+[10.891049] (-) TimerEvent: {}
+[10.980628] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"reading manifest file 'f1tenth_icra_race_msgs.egg-info/SOURCES.txt'\n"}
+[10.982410] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"writing manifest file 'f1tenth_icra_race_msgs.egg-info/SOURCES.txt'\n"}
+[10.991198] (-) TimerEvent: {}
+[11.079267] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_f1tenth_icra_race_msgs_egg\n'}
+[11.091325] (-) TimerEvent: {}
+[11.138742] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  4%] Generating C++ code for ROS interfaces\n'}
+[11.195097] (-) TimerEvent: {}
+[11.295392] (-) TimerEvent: {}
+[11.395688] (-) TimerEvent: {}
+[11.495999] (-) TimerEvent: {}
+[11.596310] (-) TimerEvent: {}
+[11.696617] (-) TimerEvent: {}
+[11.796918] (-) TimerEvent: {}
+[11.897221] (-) TimerEvent: {}
+[11.997529] (-) TimerEvent: {}
+[12.097883] (-) TimerEvent: {}
+[12.198210] (-) TimerEvent: {}
+[12.298529] (-) TimerEvent: {}
+[12.398858] (-) TimerEvent: {}
+[12.503086] (-) TimerEvent: {}
+[12.539420] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  4%] Built target f1tenth_icra_race_msgs__cpp\n'}
+[12.560817] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  5%] Generating C code for ROS interfaces\n'}
+[12.603198] (-) TimerEvent: {}
+[12.703469] (-) TimerEvent: {}
+[12.803745] (-) TimerEvent: {}
+[12.904022] (-) TimerEvent: {}
+[13.004302] (-) TimerEvent: {}
+[13.104546] (-) TimerEvent: {}
+[13.204796] (-) TimerEvent: {}
+[13.305064] (-) TimerEvent: {}
+[13.405336] (-) TimerEvent: {}
+[13.505598] (-) TimerEvent: {}
+[13.605878] (-) TimerEvent: {}
+[13.706201] (-) TimerEvent: {}
+[13.806524] (-) TimerEvent: {}
+[13.906861] (-) TimerEvent: {}
+[14.007210] (-) TimerEvent: {}
+[14.107524] (-) TimerEvent: {}
+[14.111091] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__description.c.o\n'}
+[14.207673] (-) TimerEvent: {}
+[14.224322] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c.o\n'}
+[14.278604] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__description.c.o\n'}
+[14.307829] (-) TimerEvent: {}
+[14.353170] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__functions.c.o\n'}
+[14.409136] (-) TimerEvent: {}
+[14.450720] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c.o\n'}
+[14.503220] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 13%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt__description.c.o\n'}
+[14.509216] (-) TimerEvent: {}
+[14.570645] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt__functions.c.o\n'}
+[14.609377] (-) TimerEvent: {}
+[14.692885] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c.o\n'}
+[14.709519] (-) TimerEvent: {}
+[14.767409] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__description.c.o\n'}
+[14.815079] (-) TimerEvent: {}
+[14.863299] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__functions.c.o\n'}
+[14.915213] (-) TimerEvent: {}
+[14.969464] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c.o\n'}
+[15.015352] (-) TimerEvent: {}
+[15.050399] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__functions.c.o\n'}
+[15.115513] (-) TimerEvent: {}
+[15.204132] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 22%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__description.c.o\n'}
+[15.215643] (-) TimerEvent: {}
+[15.303831] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 24%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c.o\n'}
+[15.323065] (-) TimerEvent: {}
+[15.418870] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 25%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_c.dir/rosidl_generator_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__functions.c.o\n'}
+[15.423214] (-) TimerEvent: {}
+[15.514299] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 26%] Linking C shared library libf1tenth_icra_race_msgs__rosidl_generator_c.so\n'}
+[15.523349] (-) TimerEvent: {}
+[15.585545] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 26%] Built target f1tenth_icra_race_msgs__rosidl_generator_c\n'}
+[15.603818] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 28%] Generating C type support for eProsima Fast-RTPS\n'}
+[15.623475] (-) TimerEvent: {}
+[15.723763] (-) TimerEvent: {}
+[15.824867] (-) TimerEvent: {}
+[15.925170] (-) TimerEvent: {}
+[16.025478] (-) TimerEvent: {}
+[16.125763] (-) TimerEvent: {}
+[16.226065] (-) TimerEvent: {}
+[16.326372] (-) TimerEvent: {}
+[16.426671] (-) TimerEvent: {}
+[16.526996] (-) TimerEvent: {}
+[16.627326] (-) TimerEvent: {}
+[16.687889] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support_c.cpp.o\n'}
+[16.727463] (-) TimerEvent: {}
+[16.827768] (-) TimerEvent: {}
+[16.928077] (-) TimerEvent: {}
+[17.031082] (-) TimerEvent: {}
+[17.131402] (-) TimerEvent: {}
+[17.231695] (-) TimerEvent: {}
+[17.331982] (-) TimerEvent: {}
+[17.432310] (-) TimerEvent: {}
+[17.532632] (-) TimerEvent: {}
+[17.612583] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 30%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support_c.cpp.o\n'}
+[17.632765] (-) TimerEvent: {}
+[17.733063] (-) TimerEvent: {}
+[17.833372] (-) TimerEvent: {}
+[17.933705] (-) TimerEvent: {}
+[18.034048] (-) TimerEvent: {}
+[18.134382] (-) TimerEvent: {}
+[18.234698] (-) TimerEvent: {}
+[18.335039] (-) TimerEvent: {}
+[18.435382] (-) TimerEvent: {}
+[18.451912] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 32%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support_c.cpp.o\n'}
+[18.539077] (-) TimerEvent: {}
+[18.639400] (-) TimerEvent: {}
+[18.739738] (-) TimerEvent: {}
+[18.840051] (-) TimerEvent: {}
+[18.940389] (-) TimerEvent: {}
+[19.040732] (-) TimerEvent: {}
+[19.141061] (-) TimerEvent: {}
+[19.241415] (-) TimerEvent: {}
+[19.317164] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support_c.cpp.o\n'}
+[19.341567] (-) TimerEvent: {}
+[19.441891] (-) TimerEvent: {}
+[19.542234] (-) TimerEvent: {}
+[19.642573] (-) TimerEvent: {}
+[19.742931] (-) TimerEvent: {}
+[19.847083] (-) TimerEvent: {}
+[19.947384] (-) TimerEvent: {}
+[20.047681] (-) TimerEvent: {}
+[20.137717] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support_c.cpp.o\n'}
+[20.147778] (-) TimerEvent: {}
+[20.248021] (-) TimerEvent: {}
+[20.348318] (-) TimerEvent: {}
+[20.448610] (-) TimerEvent: {}
+[20.548923] (-) TimerEvent: {}
+[20.649242] (-) TimerEvent: {}
+[20.749570] (-) TimerEvent: {}
+[20.851056] (-) TimerEvent: {}
+[20.951363] (-) TimerEvent: {}
+[21.022159] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 36%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[21.053459] (-) TimerEvent: {}
+[21.153822] (-) TimerEvent: {}
+[21.166122] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 36%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c\n'}
+[21.188377] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 37%] Generating C++ type support dispatch for ROS interfaces\n'}
+[21.259965] (-) TimerEvent: {}
+[21.360253] (-) TimerEvent: {}
+[21.460540] (-) TimerEvent: {}
+[21.560830] (-) TimerEvent: {}
+[21.661109] (-) TimerEvent: {}
+[21.761404] (-) TimerEvent: {}
+[21.861740] (-) TimerEvent: {}
+[21.962082] (-) TimerEvent: {}
+[22.012865] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/obstacle_array__type_support.cpp.o\n'}
+[22.062249] (-) TimerEvent: {}
+[22.163083] (-) TimerEvent: {}
+[22.263418] (-) TimerEvent: {}
+[22.363738] (-) TimerEvent: {}
+[22.464078] (-) TimerEvent: {}
+[22.564460] (-) TimerEvent: {}
+[22.585740] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/obstacle_msg__type_support.cpp.o\n'}
+[22.664584] (-) TimerEvent: {}
+[22.764884] (-) TimerEvent: {}
+[22.865227] (-) TimerEvent: {}
+[22.965572] (-) TimerEvent: {}
+[23.065883] (-) TimerEvent: {}
+[23.126255] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/ot_wpnt_array__type_support.cpp.o\n'}
+[23.166015] (-) TimerEvent: {}
+[23.266327] (-) TimerEvent: {}
+[23.366653] (-) TimerEvent: {}
+[23.466989] (-) TimerEvent: {}
+[23.567319] (-) TimerEvent: {}
+[23.652905] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/wpnt__type_support.cpp.o\n'}
+[23.667485] (-) TimerEvent: {}
+[23.771087] (-) TimerEvent: {}
+[23.871399] (-) TimerEvent: {}
+[23.971710] (-) TimerEvent: {}
+[24.072018] (-) TimerEvent: {}
+[24.172342] (-) TimerEvent: {}
+[24.173339] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/f1tenth_icra_race_msgs/msg/wpnt_array__type_support.cpp.o\n'}
+[24.272507] (-) TimerEvent: {}
+[24.372852] (-) TimerEvent: {}
+[24.473174] (-) TimerEvent: {}
+[24.573483] (-) TimerEvent: {}
+[24.673791] (-) TimerEvent: {}
+[24.704732] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 45%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_cpp.so\n'}
+[24.773938] (-) TimerEvent: {}
+[24.790242] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 45%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_cpp\n'}
+[24.808332] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 46%] Generating C++ introspection for ROS interfaces\n'}
+[24.874081] (-) TimerEvent: {}
+[24.974381] (-) TimerEvent: {}
+[25.074686] (-) TimerEvent: {}
+[25.175012] (-) TimerEvent: {}
+[25.275305] (-) TimerEvent: {}
+[25.379071] (-) TimerEvent: {}
+[25.479385] (-) TimerEvent: {}
+[25.580204] (-) TimerEvent: {}
+[25.680773] (-) TimerEvent: {}
+[25.743081] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.cpp.o\n'}
+[25.780941] (-) TimerEvent: {}
+[25.881428] (-) TimerEvent: {}
+[25.987062] (-) TimerEvent: {}
+[26.087380] (-) TimerEvent: {}
+[26.187715] (-) TimerEvent: {}
+[26.288039] (-) TimerEvent: {}
+[26.388380] (-) TimerEvent: {}
+[26.403038] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 49%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.cpp.o\n'}
+[26.488522] (-) TimerEvent: {}
+[26.588839] (-) TimerEvent: {}
+[26.689155] (-) TimerEvent: {}
+[26.789477] (-) TimerEvent: {}
+[26.889822] (-) TimerEvent: {}
+[26.990150] (-) TimerEvent: {}
+[27.017089] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.cpp.o\n'}
+[27.090307] (-) TimerEvent: {}
+[27.190596] (-) TimerEvent: {}
+[27.290880] (-) TimerEvent: {}
+[27.391185] (-) TimerEvent: {}
+[27.491491] (-) TimerEvent: {}
+[27.555531] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.cpp.o\n'}
+[27.591835] (-) TimerEvent: {}
+[27.695091] (-) TimerEvent: {}
+[27.795427] (-) TimerEvent: {}
+[27.895746] (-) TimerEvent: {}
+[27.996096] (-) TimerEvent: {}
+[28.096441] (-) TimerEvent: {}
+[28.175901] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.cpp.o\n'}
+[28.196604] (-) TimerEvent: {}
+[28.296948] (-) TimerEvent: {}
+[28.397295] (-) TimerEvent: {}
+[28.497770] (-) TimerEvent: {}
+[28.598989] (-) TimerEvent: {}
+[28.701201] (-) TimerEvent: {}
+[28.739624] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 54%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[28.800476] (-) TimerEvent: {}
+[28.900766] (-) TimerEvent: {}
+[28.912278] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 54%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp\n'}
+[28.929478] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 56%] Generating C type support dispatch for ROS interfaces\n'}
+[29.000899] (-) TimerEvent: {}
+[29.101118] (-) TimerEvent: {}
+[29.201287] (-) TimerEvent: {}
+[29.301495] (-) TimerEvent: {}
+[29.401727] (-) TimerEvent: {}
+[29.501947] (-) TimerEvent: {}
+[29.602193] (-) TimerEvent: {}
+[29.702437] (-) TimerEvent: {}
+[29.711275] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 57%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/obstacle_array__type_support.cpp.o\n'}
+[29.795008] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/wpnt__type_support.cpp.o\n'}
+[29.807077] (-) TimerEvent: {}
+[29.882550] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/wpnt_array__type_support.cpp.o\n'}
+[29.907148] (-) TimerEvent: {}
+[29.968288] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 61%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/ot_wpnt_array__type_support.cpp.o\n'}
+[30.011049] (-) TimerEvent: {}
+[30.046076] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/f1tenth_icra_race_msgs/msg/obstacle_msg__type_support.cpp.o\n'}
+[30.111661] (-) TimerEvent: {}
+[30.117108] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 64%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_c.so\n'}
+[30.193854] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 64%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_c\n'}
+[30.215238] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 65%] Generating C introspection for ROS interfaces\n'}
+[30.215629] (-) TimerEvent: {}
+[30.315827] (-) TimerEvent: {}
+[30.416132] (-) TimerEvent: {}
+[30.516472] (-) TimerEvent: {}
+[30.616772] (-) TimerEvent: {}
+[30.717068] (-) TimerEvent: {}
+[30.817368] (-) TimerEvent: {}
+[30.917662] (-) TimerEvent: {}
+[31.017988] (-) TimerEvent: {}
+[31.118926] (-) TimerEvent: {}
+[31.163876] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 66%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c.o\n'}
+[31.219063] (-) TimerEvent: {}
+[31.286450] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 68%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c.o\n'}
+[31.319234] (-) TimerEvent: {}
+[31.375632] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 69%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c.o\n'}
+[31.419384] (-) TimerEvent: {}
+[31.462800] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 70%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c.o\n'}
+[31.519554] (-) TimerEvent: {}
+[31.551240] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 72%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c.o\n'}
+[31.619722] (-) TimerEvent: {}
+[31.637273] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 73%] Linking C shared library libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so\n'}
+[31.720937] (-) TimerEvent: {}
+[31.728366] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 73%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_introspection_c\n'}
+[31.751476] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 74%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[31.821668] (-) TimerEvent: {}
+[31.926128] (-) TimerEvent: {}
+[32.026452] (-) TimerEvent: {}
+[32.126756] (-) TimerEvent: {}
+[32.227300] (-) TimerEvent: {}
+[32.327599] (-) TimerEvent: {}
+[32.431055] (-) TimerEvent: {}
+[32.531349] (-) TimerEvent: {}
+[32.631654] (-) TimerEvent: {}
+[32.731958] (-) TimerEvent: {}
+[32.832281] (-) TimerEvent: {}
+[32.891093] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_array__type_support.cpp.o\n'}
+[32.932435] (-) TimerEvent: {}
+[33.032735] (-) TimerEvent: {}
+[33.133040] (-) TimerEvent: {}
+[33.233362] (-) TimerEvent: {}
+[33.333677] (-) TimerEvent: {}
+[33.433992] (-) TimerEvent: {}
+[33.534310] (-) TimerEvent: {}
+[33.634633] (-) TimerEvent: {}
+[33.734947] (-) TimerEvent: {}
+[33.825642] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt_array__type_support.cpp.o\n'}
+[33.834990] (-) TimerEvent: {}
+[33.935207] (-) TimerEvent: {}
+[34.035525] (-) TimerEvent: {}
+[34.135861] (-) TimerEvent: {}
+[34.236201] (-) TimerEvent: {}
+[34.336543] (-) TimerEvent: {}
+[34.436882] (-) TimerEvent: {}
+[34.537232] (-) TimerEvent: {}
+[34.639032] (-) TimerEvent: {}
+[34.693934] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/wpnt__type_support.cpp.o\n'}
+[34.739360] (-) TimerEvent: {}
+[34.839645] (-) TimerEvent: {}
+[34.939923] (-) TimerEvent: {}
+[35.040205] (-) TimerEvent: {}
+[35.140864] (-) TimerEvent: {}
+[35.241193] (-) TimerEvent: {}
+[35.341558] (-) TimerEvent: {}
+[35.441879] (-) TimerEvent: {}
+[35.531845] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/ot_wpnt_array__type_support.cpp.o\n'}
+[35.542030] (-) TimerEvent: {}
+[35.642360] (-) TimerEvent: {}
+[35.742685] (-) TimerEvent: {}
+[35.843022] (-) TimerEvent: {}
+[35.943340] (-) TimerEvent: {}
+[36.043651] (-) TimerEvent: {}
+[36.144011] (-) TimerEvent: {}
+[36.244519] (-) TimerEvent: {}
+[36.344835] (-) TimerEvent: {}
+[36.440235] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps/obstacle_msg__type_support.cpp.o\n'}
+[36.444926] (-) TimerEvent: {}
+[36.546326] (-) TimerEvent: {}
+[36.646688] (-) TimerEvent: {}
+[36.747052] (-) TimerEvent: {}
+[36.847392] (-) TimerEvent: {}
+[36.951084] (-) TimerEvent: {}
+[37.051414] (-) TimerEvent: {}
+[37.151738] (-) TimerEvent: {}
+[37.252107] (-) TimerEvent: {}
+[37.277884] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 82%] Linking CXX shared library libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[37.355086] (-) TimerEvent: {}
+[37.433669] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 82%] Built target f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[37.455183] (-) TimerEvent: {}
+[37.470889] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 82%] Built target f1tenth_icra_race_msgs\n'}
+[37.509239] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 84%] Generating Python code for ROS interfaces\n'}
+[37.563052] (-) TimerEvent: {}
+[37.663346] (-) TimerEvent: {}
+[37.763659] (-) TimerEvent: {}
+[37.863968] (-) TimerEvent: {}
+[37.964275] (-) TimerEvent: {}
+[38.064567] (-) TimerEvent: {}
+[38.164866] (-) TimerEvent: {}
+[38.265164] (-) TimerEvent: {}
+[38.365466] (-) TimerEvent: {}
+[38.465732] (-) TimerEvent: {}
+[38.566029] (-) TimerEvent: {}
+[38.666339] (-) TimerEvent: {}
+[38.766648] (-) TimerEvent: {}
+[38.866978] (-) TimerEvent: {}
+[38.967292] (-) TimerEvent: {}
+[39.070931] (-) TimerEvent: {}
+[39.160996] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 84%] Built target f1tenth_icra_race_msgs__py\n'}
+[39.171077] (-) TimerEvent: {}
+[39.218753] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_obstacle_array_s.c.o\n'}
+[39.271363] (-) TimerEvent: {}
+[39.371651] (-) TimerEvent: {}
+[39.475083] (-) TimerEvent: {}
+[39.513675] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 86%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_wpnt_array_s.c.o\n'}
+[39.576045] (-) TimerEvent: {}
+[39.676962] (-) TimerEvent: {}
+[39.744856] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 88%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_wpnt_s.c.o\n'}
+[39.777729] (-) TimerEvent: {}
+[39.878033] (-) TimerEvent: {}
+[39.973064] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_ot_wpnt_array_s.c.o\n'}
+[39.978146] (-) TimerEvent: {}
+[40.078551] (-) TimerEvent: {}
+[40.179052] (-) TimerEvent: {}
+[40.245032] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/f1tenth_icra_race_msgs__rosidl_generator_py.dir/rosidl_generator_py/f1tenth_icra_race_msgs/msg/_obstacle_msg_s.c.o\n'}
+[40.279230] (-) TimerEvent: {}
+[40.379547] (-) TimerEvent: {}
+[40.479888] (-) TimerEvent: {}
+[40.525769] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 92%] Linking C shared library libf1tenth_icra_race_msgs__rosidl_generator_py.so\n'}
+[40.583077] (-) TimerEvent: {}
+[40.649749] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 92%] Built target f1tenth_icra_race_msgs__rosidl_generator_py\n'}
+[40.683225] (-) TimerEvent: {}
+[40.701949] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[40.783368] (-) TimerEvent: {}
+[40.883698] (-) TimerEvent: {}
+[40.915415] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 94%] Linking C shared module rosidl_generator_py/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[40.976937] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 94%] Built target f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[40.987089] (-) TimerEvent: {}
+[41.015476] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_c.c.o\n'}
+[41.087254] (-) TimerEvent: {}
+[41.187580] (-) TimerEvent: {}
+[41.198303] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 97%] Linking C shared module rosidl_generator_py/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so\n'}
+[41.254710] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 97%] Built target f1tenth_icra_race_msgs_s__rosidl_typesupport_c\n'}
+[41.287725] (-) TimerEvent: {}
+[41.302019] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[ 98%] Building C object CMakeFiles/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[41.388426] (-) TimerEvent: {}
+[41.493469] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[100%] Linking C shared module rosidl_generator_py/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[41.493895] (-) TimerEvent: {}
+[41.544528] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'[100%] Built target f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c\n'}
+[41.569602] (f1tenth_icra_race_msgs) CommandEnded: {'returncode': 0}
+[41.571027] (f1tenth_icra_race_msgs) JobProgress: {'identifier': 'f1tenth_icra_race_msgs', 'progress': 'install'}
+[41.571423] (f1tenth_icra_race_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs'], 'cwd': '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/f1tenth_icra_race_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[41.591383] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[41.592246] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/rosidl_interfaces/f1tenth_icra_race_msgs\n'}
+[41.592398] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleArray.json\n'}
+[41.592524] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleMsg.json\n'}
+[41.592644] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/OTWpntArray.json\n'}
+[41.592759] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/Wpnt.json\n'}
+[41.592870] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/WpntArray.json\n'}
+[41.592980] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs\n'}
+[41.593088] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg\n'}
+[41.593198] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_array.h\n'}
+[41.593307] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[41.593448] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/ot_wpnt_array.h\n'}
+[41.593561] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_msg.h\n'}
+[41.593670] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt_array.h\n'}
+[41.593781] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail\n'}
+[41.593892] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.h\n'}
+[41.594004] (-) TimerEvent: {}
+[41.594026] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__functions.c\n'}
+[41.594138] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.h\n'}
+[41.594251] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__struct.h\n'}
+[41.594375] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__functions.c\n'}
+[41.594494] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c\n'}
+[41.594607] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__functions.h\n'}
+[41.594718] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__struct.h\n'}
+[41.595081] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__description.c\n'}
+[41.595619] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__functions.h\n'}
+[41.596153] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__description.c\n'}
+[41.596641] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__functions.c\n'}
+[41.597125] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__struct.h\n'}
+[41.597629] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c\n'}
+[41.598121] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c\n'}
+[41.598608] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__functions.h\n'}
+[41.599358] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c\n'}
+[41.599867] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.h\n'}
+[41.600344] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__struct.h\n'}
+[41.600838] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c\n'}
+[41.601320] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__functions.c\n'}
+[41.601841] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__description.c\n'}
+[41.607463] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__description.c\n'}
+[41.607741] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__description.c\n'}
+[41.607881] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__functions.h\n'}
+[41.608010] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__struct.h\n'}
+[41.608131] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__functions.h\n'}
+[41.608246] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__functions.c\n'}
+[41.608360] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.h\n'}
+[41.608486] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.h\n'}
+[41.608603] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt.h\n'}
+[41.608715] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/library_path.sh\n'}
+[41.608825] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/library_path.dsv\n'}
+[41.608934] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_c.so\n'}
+[41.609041] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_c.so" to ""\n'}
+[41.609147] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs\n'}
+[41.609254] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg\n'}
+[41.609359] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[41.609467] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail\n'}
+[41.609572] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_fastrtps_c.h\n'}
+[41.609680] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_c.h\n'}
+[41.609800] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_fastrtps_c.h\n'}
+[41.609906] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_fastrtps_c.h\n'}
+[41.610013] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_fastrtps_c.h\n'}
+[41.610122] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[41.610228] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[41.610336] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs\n'}
+[41.610442] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg\n'}
+[41.610547] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_msg.hpp\n'}
+[41.610866] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[41.611425] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/ot_wpnt_array.hpp\n'}
+[41.611923] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt.hpp\n'}
+[41.612395] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail\n'}
+[41.615162] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.hpp\n'}
+[41.615358] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__struct.hpp\n'}
+[41.615508] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__struct.hpp\n'}
+[41.615636] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__traits.hpp\n'}
+[41.615760] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__struct.hpp\n'}
+[41.615877] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__struct.hpp\n'}
+[41.615988] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__traits.hpp\n'}
+[41.616109] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.hpp\n'}
+[41.616219] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.hpp\n'}
+[41.616326] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__traits.hpp\n'}
+[41.616433] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.hpp\n'}
+[41.616540] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__builder.hpp\n'}
+[41.616646] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.hpp\n'}
+[41.616752] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__builder.hpp\n'}
+[41.616856] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__struct.hpp\n'}
+[41.616963] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__builder.hpp\n'}
+[41.617070] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__builder.hpp\n'}
+[41.617466] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__builder.hpp\n'}
+[41.617968] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__traits.hpp\n'}
+[41.623286] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__traits.hpp\n'}
+[41.623526] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/obstacle_array.hpp\n'}
+[41.623667] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/wpnt_array.hpp\n'}
+[41.623795] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs\n'}
+[41.623941] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg\n'}
+[41.624061] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[41.624177] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail\n'}
+[41.624302] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[41.624421] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[41.624532] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[41.624640] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[41.624747] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[41.624854] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/dds_fastrtps\n'}
+[41.624961] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[41.625067] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[41.625171] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs\n'}
+[41.625276] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg\n'}
+[41.625381] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[41.625486] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail\n'}
+[41.625591] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_introspection_c.h\n'}
+[41.625697] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_introspection_c.h\n'}
+[41.625804] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.c\n'}
+[41.625909] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_introspection_c.h\n'}
+[41.626014] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.c\n'}
+[41.626120] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.c\n'}
+[41.626238] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.c\n'}
+[41.626345] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.c\n'}
+[41.626449] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_introspection_c.h\n'}
+[41.626555] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_introspection_c.h\n'}
+[41.626679] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so\n'}
+[41.627449] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[41.627954] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_c.so\n'}
+[41.628840] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_c.so" to ""\n'}
+[41.629239] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs\n'}
+[41.631031] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg\n'}
+[41.631381] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail\n'}
+[41.631533] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__rosidl_typesupport_introspection_cpp.hpp\n'}
+[41.631661] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__type_support.cpp\n'}
+[41.631781] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[41.631895] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_msg__type_support.cpp\n'}
+[41.632008] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[41.632120] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt__rosidl_typesupport_introspection_cpp.hpp\n'}
+[41.632230] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[41.632352] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/obstacle_array__type_support.cpp\n'}
+[41.632463] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/wpnt_array__type_support.cpp\n'}
+[41.632691] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/include/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs/msg/detail/ot_wpnt_array__type_support.cpp\n'}
+[41.633292] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[41.634246] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[41.634689] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_cpp.so\n'}
+[41.635587] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[41.636016] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/pythonpath.sh\n'}
+[41.639283] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/pythonpath.dsv\n'}
+[41.639512] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info\n'}
+[41.639652] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[41.639780] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[41.639924] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[41.640051] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[41.640169] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs\n'}
+[41.640281] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/__init__.py\n'}
+[41.640391] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[41.640499] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[41.640609] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so\n'}
+[41.640728] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[41.640834] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[41.640941] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg\n'}
+[41.641047] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_s.c\n'}
+[41.641154] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/__init__.py\n'}
+[41.641487] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_ot_wpnt_array_s.c\n'}
+[41.642009] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt.py\n'}
+[41.642507] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_msg.py\n'}
+[41.642987] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_array.py\n'}
+[41.643508] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_msg_s.c\n'}
+[41.644004] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_array_s.c\n'}
+[41.645419] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_array_s.c\n'}
+[41.645943] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_ot_wpnt_array.py\n'}
+[41.647424] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_array.py\n'}
+[41.647609] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/_f1tenth_icra_race_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[41.694167] (-) TimerEvent: {}
+[41.756355] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Listing '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs'...\n"}
+[41.756742] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/__init__.py'...\n"}
+[41.756891] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Listing '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg'...\n"}
+[41.757021] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/__init__.py'...\n"}
+[41.757141] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_array.py'...\n"}
+[41.757275] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_obstacle_msg.py'...\n"}
+[41.757420] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_ot_wpnt_array.py'...\n"}
+[41.757535] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt.py'...\n"}
+[41.757646] (f1tenth_icra_race_msgs) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/msg/_wpnt_array.py'...\n"}
+[41.775407] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[41.775796] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[41.775946] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[41.776074] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[41.776200] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so\n'}
+[41.776794] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages/f1tenth_icra_race_msgs/f1tenth_icra_race_msgs_s__rosidl_typesupport_c.so" to ""\n'}
+[41.777287] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_py.so\n'}
+[41.778216] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/libf1tenth_icra_race_msgs__rosidl_generator_py.so" to ""\n'}
+[41.778636] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust\n'}
+[41.779159] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src\n'}
+[41.779617] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/lib.rs\n'}
+[41.780117] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/msg.rs\n'}
+[41.780605] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/msg\n'}
+[41.781043] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/src/msg/rmw.rs\n'}
+[41.781564] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/Cargo.toml\n'}
+[41.787267] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/rust/build.rs\n'}
+[41.787512] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleArray.idl\n'}
+[41.787654] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleMsg.idl\n'}
+[41.787779] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/OTWpntArray.idl\n'}
+[41.787897] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/Wpnt.idl\n'}
+[41.788011] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/WpntArray.idl\n'}
+[41.788124] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleArray.msg\n'}
+[41.788232] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/ObstacleMsg.msg\n'}
+[41.788338] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/OTWpntArray.msg\n'}
+[41.788458] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/Wpnt.msg\n'}
+[41.788571] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/msg/WpntArray.msg\n'}
+[41.788679] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/package_run_dependencies/f1tenth_icra_race_msgs\n'}
+[41.788788] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/parent_prefix_path/f1tenth_icra_race_msgs\n'}
+[41.788918] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/ament_prefix_path.sh\n'}
+[41.789029] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/ament_prefix_path.dsv\n'}
+[41.789137] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/path.sh\n'}
+[41.789245] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/environment/path.dsv\n'}
+[41.789352] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.bash\n'}
+[41.789458] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.sh\n'}
+[41.789563] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.zsh\n'}
+[41.789668] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/local_setup.dsv\n'}
+[41.789772] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/package.dsv\n'}
+[41.789888] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/ament_index/resource_index/packages/f1tenth_icra_race_msgs\n'}
+[41.789995] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_cExport.cmake\n'}
+[41.790101] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[41.790439] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[41.791058] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[41.791656] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_cppExport.cmake\n'}
+[41.792281] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[41.792883] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[41.793478] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[41.794064] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[41.794234] (-) TimerEvent: {}
+[41.794772] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cExport.cmake\n'}
+[41.795375] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[41.796017] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[41.796586] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[41.797219] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[41.797831] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[41.799029] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_pyExport.cmake\n'}
+[41.799422] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/export_f1tenth_icra_race_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[41.799697] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[41.799954] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[41.800100] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[41.800766] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[41.800935] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[41.801201] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[41.801346] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[41.801470] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[41.801587] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgsConfig.cmake\n'}
+[41.801805] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake/f1tenth_icra_race_msgsConfig-version.cmake\n'}
+[41.801942] (f1tenth_icra_race_msgs) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/package.xml\n'}
+[41.806274] (f1tenth_icra_race_msgs) CommandEnded: {'returncode': 0}
+[41.839072] (f1tenth_icra_race_msgs) JobEnded: {'identifier': 'f1tenth_icra_race_msgs', 'rc': 0}
+[41.839680] (f1tenth_icra_race) JobStarted: {'identifier': 'f1tenth_icra_race'}
+[41.859775] (f1tenth_icra_race) JobProgress: {'identifier': 'f1tenth_icra_race', 'progress': 'cmake'}
+[41.860622] (f1tenth_icra_race) Command: {'cmd': ['/usr/bin/cmake', '/home/nvidia/race3_ws/src/f1tenth-icra-race', '-DCMAKE_INSTALL_PREFIX=/home/nvidia/race3_ws/install/f1tenth_icra_race'], 'cwd': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[41.895118] (-) TimerEvent: {}
+[41.991049] (f1tenth_icra_race) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[41.995204] (-) TimerEvent: {}
+[42.077461] (f1tenth_icra_race) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[42.095781] (-) TimerEvent: {}
+[42.105278] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[42.195930] (-) TimerEvent: {}
+[42.299102] (-) TimerEvent: {}
+[42.343153] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[42.363301] (f1tenth_icra_race) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[42.363621] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[42.363760] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[42.377897] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[42.401103] (-) TimerEvent: {}
+[42.501421] (-) TimerEvent: {}
+[42.601764] (-) TimerEvent: {}
+[42.620230] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[42.644724] (f1tenth_icra_race) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[42.645173] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[42.645990] (f1tenth_icra_race) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[42.663206] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[42.701902] (-) TimerEvent: {}
+[42.802187] (-) TimerEvent: {}
+[42.902504] (-) TimerEvent: {}
+[43.002796] (-) TimerEvent: {}
+[43.018763] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[43.102938] (-) TimerEvent: {}
+[43.203272] (-) TimerEvent: {}
+[43.298825] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[43.303361] (-) TimerEvent: {}
+[43.403603] (-) TimerEvent: {}
+[43.410625] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[43.444630] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[43.484266] (f1tenth_icra_race) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[43.503746] (-) TimerEvent: {}
+[43.529711] (f1tenth_icra_race) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[43.603884] (-) TimerEvent: {}
+[43.704174] (-) TimerEvent: {}
+[43.726695] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[43.739208] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[43.804325] (-) TimerEvent: {}
+[43.904922] (-) TimerEvent: {}
+[43.940912] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[44.000483] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[44.004994] (-) TimerEvent: {}
+[44.063691] (f1tenth_icra_race) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[44.105156] (-) TimerEvent: {}
+[44.205475] (-) TimerEvent: {}
+[44.300242] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found rclpy: 7.1.12 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[44.305542] (-) TimerEvent: {}
+[44.307240] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[44.405725] (-) TimerEvent: {}
+[44.431020] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[44.482091] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)\n'}
+[44.511060] (-) TimerEvent: {}
+[44.536212] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found tf2: 0.36.22 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[44.549181] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.22 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[44.594672] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[44.597490] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[44.597792] (f1tenth_icra_race) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[44.611166] (-) TimerEvent: {}
+[44.711452] (-) TimerEvent: {}
+[44.811783] (-) TimerEvent: {}
+[44.907168] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found f1tenth_icra_race_msgs: 0.0.0 (/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/share/f1tenth_icra_race_msgs/cmake)\n'}
+[44.911862] (-) TimerEvent: {}
+[45.012102] (-) TimerEvent: {}
+[45.112804] (-) TimerEvent: {}
+[45.216571] (-) TimerEvent: {}
+[45.224492] (f1tenth_icra_race) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[45.316223] (-) TimerEvent: {}
+[45.416548] (-) TimerEvent: {}
+[45.496949] (f1tenth_icra_race) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[45.503295] (f1tenth_icra_race) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/nvidia/race3_ws/src/f1tenth-icra-race/include\n'}
+[45.503651] (f1tenth_icra_race) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[45.503792] (f1tenth_icra_race) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[45.503917] (f1tenth_icra_race) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[45.504034] (f1tenth_icra_race) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[45.505223] (f1tenth_icra_race) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[45.510281] (f1tenth_icra_race) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[45.510616] (f1tenth_icra_race) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[45.512796] (f1tenth_icra_race) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[45.518993] (f1tenth_icra_race) StdoutLine: {'line': b'-- Configuring done (3.6s)\n'}
+[45.519185] (-) TimerEvent: {}
+[45.551112] (f1tenth_icra_race) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[45.562007] (f1tenth_icra_race) StdoutLine: {'line': b'-- Build files have been written to: /home/nvidia/race3_ws/build/f1tenth_icra_race\n'}
+[45.593343] (f1tenth_icra_race) CommandEnded: {'returncode': 0}
+[45.594020] (f1tenth_icra_race) JobProgress: {'identifier': 'f1tenth_icra_race', 'progress': 'build'}
+[45.594059] (f1tenth_icra_race) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nvidia/race3_ws/build/f1tenth_icra_race', '--', '-j6', '-l6'], 'cwd': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[45.619346] (-) TimerEvent: {}
+[45.719429] (f1tenth_icra_race) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/frenet_conversion.dir/src/frenet_conversion.cpp.o\n'}
+[45.719830] (-) TimerEvent: {}
+[45.820033] (-) TimerEvent: {}
+[45.920369] (-) TimerEvent: {}
+[46.020692] (-) TimerEvent: {}
+[46.120997] (-) TimerEvent: {}
+[46.221304] (-) TimerEvent: {}
+[46.321596] (-) TimerEvent: {}
+[46.421939] (-) TimerEvent: {}
+[46.461636] (f1tenth_icra_race) StdoutLine: {'line': b'[ 50%] Linking CXX static library libfrenet_conversion.a\n'}
+[46.527102] (-) TimerEvent: {}
+[46.548109] (f1tenth_icra_race) StdoutLine: {'line': b'[ 50%] Built target frenet_conversion\n'}
+[46.627241] (-) TimerEvent: {}
+[46.633037] (f1tenth_icra_race) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_copy_modules\n'}
+[46.686408] (f1tenth_icra_race) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/opponent_detection_node_cpp.dir/src/opponent_detection_node.cpp.o\n'}
+[46.727416] (-) TimerEvent: {}
+[46.827747] (-) TimerEvent: {}
+[46.928070] (-) TimerEvent: {}
+[47.028369] (-) TimerEvent: {}
+[47.128668] (-) TimerEvent: {}
+[47.228965] (-) TimerEvent: {}
+[47.329260] (-) TimerEvent: {}
+[47.429549] (-) TimerEvent: {}
+[47.529873] (-) TimerEvent: {}
+[47.630215] (-) TimerEvent: {}
+[47.730542] (-) TimerEvent: {}
+[47.830869] (-) TimerEvent: {}
+[47.935084] (-) TimerEvent: {}
+[48.035414] (-) TimerEvent: {}
+[48.135751] (-) TimerEvent: {}
+[48.236088] (-) TimerEvent: {}
+[48.336420] (-) TimerEvent: {}
+[48.437013] (-) TimerEvent: {}
+[48.537354] (-) TimerEvent: {}
+[48.637699] (-) TimerEvent: {}
+[48.738042] (-) TimerEvent: {}
+[48.838385] (-) TimerEvent: {}
+[48.938741] (-) TimerEvent: {}
+[49.039097] (-) TimerEvent: {}
+[49.139430] (-) TimerEvent: {}
+[49.243095] (-) TimerEvent: {}
+[49.343442] (-) TimerEvent: {}
+[49.443782] (-) TimerEvent: {}
+[49.544115] (-) TimerEvent: {}
+[49.644441] (-) TimerEvent: {}
+[49.744796] (-) TimerEvent: {}
+[49.845132] (-) TimerEvent: {}
+[49.945484] (-) TimerEvent: {}
+[50.045847] (-) TimerEvent: {}
+[50.146193] (-) TimerEvent: {}
+[50.246534] (-) TimerEvent: {}
+[50.346882] (-) TimerEvent: {}
+[50.451076] (-) TimerEvent: {}
+[50.551418] (-) TimerEvent: {}
+[50.651755] (-) TimerEvent: {}
+[50.752087] (-) TimerEvent: {}
+[50.852427] (-) TimerEvent: {}
+[50.952759] (-) TimerEvent: {}
+[51.053092] (-) TimerEvent: {}
+[51.153423] (-) TimerEvent: {}
+[51.253753] (-) TimerEvent: {}
+[51.354113] (-) TimerEvent: {}
+[51.454460] (-) TimerEvent: {}
+[51.554791] (-) TimerEvent: {}
+[51.655109] (-) TimerEvent: {}
+[51.755461] (-) TimerEvent: {}
+[51.857365] (-) TimerEvent: {}
+[51.958542] (-) TimerEvent: {}
+[52.058878] (-) TimerEvent: {}
+[52.159194] (-) TimerEvent: {}
+[52.263074] (-) TimerEvent: {}
+[52.363403] (-) TimerEvent: {}
+[52.463718] (-) TimerEvent: {}
+[52.564049] (-) TimerEvent: {}
+[52.664365] (-) TimerEvent: {}
+[52.764692] (-) TimerEvent: {}
+[52.865019] (-) TimerEvent: {}
+[52.965345] (-) TimerEvent: {}
+[53.065675] (-) TimerEvent: {}
+[53.165993] (-) TimerEvent: {}
+[53.266310] (-) TimerEvent: {}
+[53.366686] (-) TimerEvent: {}
+[53.467040] (-) TimerEvent: {}
+[53.567370] (-) TimerEvent: {}
+[53.667707] (-) TimerEvent: {}
+[53.768040] (-) TimerEvent: {}
+[53.868375] (-) TimerEvent: {}
+[53.968710] (-) TimerEvent: {}
+[54.069043] (-) TimerEvent: {}
+[54.169377] (-) TimerEvent: {}
+[54.269705] (-) TimerEvent: {}
+[54.370043] (-) TimerEvent: {}
+[54.415410] (f1tenth_icra_race) StderrLine: {'line': b'/home/nvidia/race3_ws/src/f1tenth-icra-race/src/opponent_detection_node.cpp: In constructor \xe2\x80\x98OpponentDetection::OpponentDetection()\xe2\x80\x99:\n'}
+[54.415920] (f1tenth_icra_race) StderrLine: {'line': b'/home/nvidia/race3_ws/src/f1tenth-icra-race/src/opponent_detection_node.cpp:177:29: warning: comparison of integer expressions of different signedness: \xe2\x80\x98std::vector<double, std::allocator<double> >::size_type\xe2\x80\x99 {aka \xe2\x80\x98long unsigned int\xe2\x80\x99} and \xe2\x80\x98int\xe2\x80\x99 [-Wsign-compare]\n'}
+[54.416087] (f1tenth_icra_race) StderrLine: {'line': b'  177 |         if (waypoint.size() <= std::max({columns["x_m"], columns["y_m"], columns["psi_racetraj_rad"],\n'}
+[54.416217] (f1tenth_icra_race) StderrLine: {'line': b'      |             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[54.416336] (f1tenth_icra_race) StderrLine: {'line': b'  178 |                                          columns["s_racetraj_m"], columns["width_right_m"], columns["width_left_m"]}))\n'}
+[54.416479] (f1tenth_icra_race) StderrLine: {'line': b'      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[54.470200] (-) TimerEvent: {}
+[54.570512] (-) TimerEvent: {}
+[54.670846] (-) TimerEvent: {}
+[54.771199] (-) TimerEvent: {}
+[54.871514] (-) TimerEvent: {}
+[54.971829] (-) TimerEvent: {}
+[55.072171] (-) TimerEvent: {}
+[55.172707] (-) TimerEvent: {}
+[55.273063] (-) TimerEvent: {}
+[55.374208] (-) TimerEvent: {}
+[55.474543] (-) TimerEvent: {}
+[55.574882] (-) TimerEvent: {}
+[55.675261] (-) TimerEvent: {}
+[55.775566] (-) TimerEvent: {}
+[55.875905] (-) TimerEvent: {}
+[55.976830] (-) TimerEvent: {}
+[56.077151] (-) TimerEvent: {}
+[56.177450] (-) TimerEvent: {}
+[56.277772] (-) TimerEvent: {}
+[56.378103] (-) TimerEvent: {}
+[56.479084] (-) TimerEvent: {}
+[56.579415] (-) TimerEvent: {}
+[56.679741] (-) TimerEvent: {}
+[56.780054] (-) TimerEvent: {}
+[56.880384] (-) TimerEvent: {}
+[56.980738] (-) TimerEvent: {}
+[57.087095] (-) TimerEvent: {}
+[57.187457] (-) TimerEvent: {}
+[57.287787] (-) TimerEvent: {}
+[57.388117] (-) TimerEvent: {}
+[57.488460] (-) TimerEvent: {}
+[57.588813] (-) TimerEvent: {}
+[57.689174] (-) TimerEvent: {}
+[57.789521] (-) TimerEvent: {}
+[57.889865] (-) TimerEvent: {}
+[57.990207] (-) TimerEvent: {}
+[58.090549] (-) TimerEvent: {}
+[58.190905] (-) TimerEvent: {}
+[58.291251] (-) TimerEvent: {}
+[58.392131] (-) TimerEvent: {}
+[58.492729] (-) TimerEvent: {}
+[58.593081] (-) TimerEvent: {}
+[58.693522] (-) TimerEvent: {}
+[58.795070] (-) TimerEvent: {}
+[58.895390] (-) TimerEvent: {}
+[58.995688] (-) TimerEvent: {}
+[59.095985] (-) TimerEvent: {}
+[59.196289] (-) TimerEvent: {}
+[59.296600] (-) TimerEvent: {}
+[59.396915] (-) TimerEvent: {}
+[59.497297] (-) TimerEvent: {}
+[59.603049] (-) TimerEvent: {}
+[59.703360] (-) TimerEvent: {}
+[59.803668] (-) TimerEvent: {}
+[59.903953] (-) TimerEvent: {}
+[60.004229] (-) TimerEvent: {}
+[60.104526] (-) TimerEvent: {}
+[60.204817] (-) TimerEvent: {}
+[60.305102] (-) TimerEvent: {}
+[60.405445] (-) TimerEvent: {}
+[60.505798] (-) TimerEvent: {}
+[60.606123] (-) TimerEvent: {}
+[60.706442] (-) TimerEvent: {}
+[60.806775] (-) TimerEvent: {}
+[60.907077] (-) TimerEvent: {}
+[61.007405] (-) TimerEvent: {}
+[61.107720] (-) TimerEvent: {}
+[61.208034] (-) TimerEvent: {}
+[61.308342] (-) TimerEvent: {}
+[61.408652] (-) TimerEvent: {}
+[61.508982] (-) TimerEvent: {}
+[61.609328] (-) TimerEvent: {}
+[61.710190] (-) TimerEvent: {}
+[61.810611] (-) TimerEvent: {}
+[61.910934] (-) TimerEvent: {}
+[62.011252] (-) TimerEvent: {}
+[62.111569] (-) TimerEvent: {}
+[62.211890] (-) TimerEvent: {}
+[62.312229] (-) TimerEvent: {}
+[62.412624] (-) TimerEvent: {}
+[62.512955] (-) TimerEvent: {}
+[62.613293] (-) TimerEvent: {}
+[62.713623] (-) TimerEvent: {}
+[62.813960] (-) TimerEvent: {}
+[62.914291] (-) TimerEvent: {}
+[63.014629] (-) TimerEvent: {}
+[63.114987] (-) TimerEvent: {}
+[63.215314] (-) TimerEvent: {}
+[63.315635] (-) TimerEvent: {}
+[63.415972] (-) TimerEvent: {}
+[63.516293] (-) TimerEvent: {}
+[63.616605] (-) TimerEvent: {}
+[63.716936] (-) TimerEvent: {}
+[63.817288] (-) TimerEvent: {}
+[63.917639] (-) TimerEvent: {}
+[64.017990] (-) TimerEvent: {}
+[64.118296] (-) TimerEvent: {}
+[64.220555] (-) TimerEvent: {}
+[64.320854] (-) TimerEvent: {}
+[64.421155] (-) TimerEvent: {}
+[64.521457] (-) TimerEvent: {}
+[64.621772] (-) TimerEvent: {}
+[64.722076] (-) TimerEvent: {}
+[64.822375] (-) TimerEvent: {}
+[64.922670] (-) TimerEvent: {}
+[65.023239] (-) TimerEvent: {}
+[65.123879] (-) TimerEvent: {}
+[65.224605] (-) TimerEvent: {}
+[65.325393] (-) TimerEvent: {}
+[65.425698] (-) TimerEvent: {}
+[65.526002] (-) TimerEvent: {}
+[65.626626] (-) TimerEvent: {}
+[65.726927] (-) TimerEvent: {}
+[65.827256] (-) TimerEvent: {}
+[65.928452] (-) TimerEvent: {}
+[66.028767] (-) TimerEvent: {}
+[66.129075] (-) TimerEvent: {}
+[66.229374] (-) TimerEvent: {}
+[66.329683] (-) TimerEvent: {}
+[66.429981] (-) TimerEvent: {}
+[66.530300] (-) TimerEvent: {}
+[66.630773] (-) TimerEvent: {}
+[66.731074] (-) TimerEvent: {}
+[66.831366] (-) TimerEvent: {}
+[66.931646] (-) TimerEvent: {}
+[67.031931] (-) TimerEvent: {}
+[67.132236] (-) TimerEvent: {}
+[67.232527] (-) TimerEvent: {}
+[67.332828] (-) TimerEvent: {}
+[67.433134] (-) TimerEvent: {}
+[67.533433] (-) TimerEvent: {}
+[67.633736] (-) TimerEvent: {}
+[67.734024] (-) TimerEvent: {}
+[67.834339] (-) TimerEvent: {}
+[67.934632] (-) TimerEvent: {}
+[68.034928] (-) TimerEvent: {}
+[68.135240] (-) TimerEvent: {}
+[68.235531] (-) TimerEvent: {}
+[68.335819] (-) TimerEvent: {}
+[68.436130] (-) TimerEvent: {}
+[68.536453] (-) TimerEvent: {}
+[68.636772] (-) TimerEvent: {}
+[68.737521] (-) TimerEvent: {}
+[68.837819] (-) TimerEvent: {}
+[68.938426] (-) TimerEvent: {}
+[69.038719] (-) TimerEvent: {}
+[69.139041] (-) TimerEvent: {}
+[69.239340] (-) TimerEvent: {}
+[69.343084] (-) TimerEvent: {}
+[69.443402] (-) TimerEvent: {}
+[69.543701] (-) TimerEvent: {}
+[69.643998] (-) TimerEvent: {}
+[69.744289] (-) TimerEvent: {}
+[69.844587] (-) TimerEvent: {}
+[69.944901] (-) TimerEvent: {}
+[70.045214] (-) TimerEvent: {}
+[70.145516] (-) TimerEvent: {}
+[70.245834] (-) TimerEvent: {}
+[70.346134] (-) TimerEvent: {}
+[70.446434] (-) TimerEvent: {}
+[70.546733] (-) TimerEvent: {}
+[70.647084] (-) TimerEvent: {}
+[70.747408] (-) TimerEvent: {}
+[70.847735] (-) TimerEvent: {}
+[70.948036] (-) TimerEvent: {}
+[71.048343] (-) TimerEvent: {}
+[71.148641] (-) TimerEvent: {}
+[71.248951] (-) TimerEvent: {}
+[71.349252] (-) TimerEvent: {}
+[71.449542] (-) TimerEvent: {}
+[71.549854] (-) TimerEvent: {}
+[71.650159] (-) TimerEvent: {}
+[71.750577] (-) TimerEvent: {}
+[71.853524] (-) TimerEvent: {}
+[71.955209] (-) TimerEvent: {}
+[72.055546] (-) TimerEvent: {}
+[72.155836] (-) TimerEvent: {}
+[72.256135] (-) TimerEvent: {}
+[72.356444] (-) TimerEvent: {}
+[72.458421] (-) TimerEvent: {}
+[72.558717] (-) TimerEvent: {}
+[72.659056] (-) TimerEvent: {}
+[72.759384] (-) TimerEvent: {}
+[72.859703] (-) TimerEvent: {}
+[72.960026] (-) TimerEvent: {}
+[73.060334] (-) TimerEvent: {}
+[73.160654] (-) TimerEvent: {}
+[73.260986] (-) TimerEvent: {}
+[73.361301] (-) TimerEvent: {}
+[73.461631] (-) TimerEvent: {}
+[73.561964] (-) TimerEvent: {}
+[73.662292] (-) TimerEvent: {}
+[73.762663] (-) TimerEvent: {}
+[73.863624] (-) TimerEvent: {}
+[73.920692] (f1tenth_icra_race) StdoutLine: {'line': b'[100%] Linking CXX executable opponent_detection_node_cpp\n'}
+[73.963763] (-) TimerEvent: {}
+[74.064247] (-) TimerEvent: {}
+[74.166002] (-) TimerEvent: {}
+[74.266345] (-) TimerEvent: {}
+[74.366700] (-) TimerEvent: {}
+[74.467066] (-) TimerEvent: {}
+[74.567395] (-) TimerEvent: {}
+[74.668417] (-) TimerEvent: {}
+[74.768705] (-) TimerEvent: {}
+[74.869024] (-) TimerEvent: {}
+[74.969559] (-) TimerEvent: {}
+[75.069823] (-) TimerEvent: {}
+[75.086067] (f1tenth_icra_race) StdoutLine: {'line': b'[100%] Built target opponent_detection_node_cpp\n'}
+[75.156194] (f1tenth_icra_race) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_copy_modules_setup\n'}
+[75.170127] (-) TimerEvent: {}
+[75.270429] (-) TimerEvent: {}
+[75.370735] (-) TimerEvent: {}
+[75.471113] (-) TimerEvent: {}
+[75.571416] (-) TimerEvent: {}
+[75.671710] (-) TimerEvent: {}
+[75.775059] (-) TimerEvent: {}
+[75.814961] (f1tenth_icra_race) StdoutLine: {'line': b'running egg_info\n'}
+[75.872649] (f1tenth_icra_race) StdoutLine: {'line': b'creating modules.egg-info\n'}
+[75.875275] (f1tenth_icra_race) StdoutLine: {'line': b'writing modules.egg-info/PKG-INFO\n'}
+[75.875544] (-) TimerEvent: {}
+[75.875575] (f1tenth_icra_race) StdoutLine: {'line': b'writing dependency_links to modules.egg-info/dependency_links.txt\n'}
+[75.875714] (f1tenth_icra_race) StdoutLine: {'line': b'writing top-level names to modules.egg-info/top_level.txt\n'}
+[75.875839] (f1tenth_icra_race) StdoutLine: {'line': b"writing manifest file 'modules.egg-info/SOURCES.txt'\n"}
+[75.975707] (-) TimerEvent: {}
+[76.042531] (f1tenth_icra_race) StdoutLine: {'line': b"reading manifest file 'modules.egg-info/SOURCES.txt'\n"}
+[76.044410] (f1tenth_icra_race) StdoutLine: {'line': b"writing manifest file 'modules.egg-info/SOURCES.txt'\n"}
+[76.075844] (-) TimerEvent: {}
+[76.139571] (f1tenth_icra_race) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_modules_egg\n'}
+[76.161175] (f1tenth_icra_race) CommandEnded: {'returncode': 0}
+[76.163401] (f1tenth_icra_race) JobProgress: {'identifier': 'f1tenth_icra_race', 'progress': 'install'}
+[76.163469] (f1tenth_icra_race) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nvidia/race3_ws/build/f1tenth_icra_race'], 'cwd': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'env': OrderedDict({'USER': 'nvidia', 'SSH_CLIENT': '192.168.137.219 52725 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:/home/nvidia/f1tenth_ws/install/vesc_driver/lib:/home/nvidia/f1tenth_ws/install/vesc_ackermann/lib:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nvidia', 'OLDPWD': '/home/nvidia', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLCON_PREFIX_PATH': '/home/nvidia/f1tenth_ws/install:/home/nvidia/f1tenth_ws/src/install:/home/nvidia/ws_stage1/install:/home/nvidia/f1tenth_ws/src/mpc-node/mpc/scripts/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nvidia', '_': '/usr/bin/nice', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '21', 'PATH': '/home/nvidia/f1tenth_ws/install/range_lib/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/2002', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nvidia/race3_ws/build/f1tenth_icra_race', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.219 52725 192.168.137.149 22', 'PYTHONPATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/f1tenth_stack/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/vesc_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/vehicle_characterization:/home/nvidia/f1tenth_ws/install/vehicle_characterization/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/joy_teleop:/home/nvidia/f1tenth_ws/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/rl_ppo/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/pure_pursuit/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/mouse_teleop:/home/nvidia/f1tenth_ws/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/lab7_pkg/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/key_teleop:/home/nvidia/f1tenth_ws/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/joy_teleop:/home/nvidia/f1tenth_ws/src/install/joy_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/particle_filter:/home/nvidia/f1tenth_ws/src/install/particle_filter/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/mpc/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/mouse_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/key_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/install/gap_follow/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1/lib/python3.12/site-packages:/home/nvidia/f1tenth_ws/src/build/ball_dribble:/home/nvidia/f1tenth_ws/src/install/ball_dribble/lib/python3.12/site-packages:/home/nvidia/ws_stage1/install/ball_dribble/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/home/nvidia/f1tenth_ws/install/waypoint:/home/nvidia/f1tenth_ws/install/vesc:/home/nvidia/f1tenth_ws/install/vesc_driver:/home/nvidia/f1tenth_ws/install/vesc_ackermann:/home/nvidia/f1tenth_ws/install/vesc_msgs:/home/nvidia/f1tenth_ws/install/teleop_tools:/home/nvidia/f1tenth_ws/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/install/rl_ppo:/home/nvidia/f1tenth_ws/install/range_lib:/home/nvidia/f1tenth_ws/install/pure_pursuit:/home/nvidia/f1tenth_ws/install/mpc:/home/nvidia/f1tenth_ws/install/lab7_pkg:/home/nvidia/f1tenth_ws/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/teleop_tools_msgs:/home/nvidia/f1tenth_ws/src/install/mpc:/home/nvidia/f1tenth_ws/src/install/gap_follow:/home/nvidia/f1tenth_ws/src/install/ackermann_mux:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nvidia/f1tenth_ws/install/f1tenth_stack:/home/nvidia/f1tenth_ws/install/vehicle_characterization:/home/nvidia/f1tenth_ws/install/joy_teleop:/home/nvidia/f1tenth_ws/install/rf2o_laser_odometry:/home/nvidia/f1tenth_ws/install/particle_filter:/home/nvidia/f1tenth_ws/install/mouse_teleop:/home/nvidia/f1tenth_ws/install/key_teleop:/home/nvidia/f1tenth_ws/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/install/ball_dribble:/home/nvidia/f1tenth_ws/install/ackermann_mux:/home/nvidia/f1tenth_ws/src/install/joy_teleop:/home/nvidia/f1tenth_ws/src/install/particle_filter:/home/nvidia/f1tenth_ws/src/install/mouse_teleop:/home/nvidia/f1tenth_ws/src/install/key_teleop:/home/nvidia/f1tenth_ws/src/install/final_race_xie_v1:/home/nvidia/f1tenth_ws/src/install/ball_dribble:/home/nvidia/ws_stage1/install/ball_dribble:/opt/ros/jazzy'}), 'shell': False}
+[76.175915] (-) TimerEvent: {}
+[76.182171] (f1tenth_icra_race) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[76.182413] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race\n'}
+[76.187640] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race/f1tenth_icra_race\n'}
+[76.187819] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race/f1tenth_icra_race/opponent_detection.h\n'}
+[76.187945] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race/f1tenth_icra_race/frenet_conversion.h\n'}
+[76.188061] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_detection_node_cpp\n'}
+[76.197821] (f1tenth_icra_race) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_detection_node_cpp" to ""\n'}
+[76.198906] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/libfrenet_conversion.a\n'}
+[76.199069] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/pythonpath.sh\n'}
+[76.199362] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/pythonpath.dsv\n'}
+[76.199785] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info\n'}
+[76.200151] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[76.200459] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[76.200740] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[76.201045] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[76.202122] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules\n'}
+[76.202267] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/__init__.py\n'}
+[76.202673] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1.py\n'}
+[76.202810] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/frenet_conversion.py\n'}
+[76.203077] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/pure_pursuit.py\n'}
+[76.203235] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_tuned.py\n'}
+[76.203532] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v6.py\n'}
+[76.203978] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v2.py\n'}
+[76.204517] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/state_helpers.py\n'}
+[76.205062] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v3.py\n'}
+[76.205565] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/utils.py\n'}
+[76.206167] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v4.py\n'}
+[76.207089] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v5.py\n'}
+[76.279052] (-) TimerEvent: {}
+[76.320342] (f1tenth_icra_race) StdoutLine: {'line': b"Listing '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules'...\n"}
+[76.320738] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/__init__.py'...\n"}
+[76.320889] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/frenet_conversion.py'...\n"}
+[76.321046] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/pure_pursuit.py'...\n"}
+[76.321169] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1.py'...\n"}
+[76.321282] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_tuned.py'...\n"}
+[76.321389] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v2.py'...\n"}
+[76.321500] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v3.py'...\n"}
+[76.321627] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v4.py'...\n"}
+[76.321733] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v5.py'...\n"}
+[76.321840] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v6.py'...\n"}
+[76.321946] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/state_helpers.py'...\n"}
+[76.322067] (f1tenth_icra_race) StdoutLine: {'line': b"Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/utils.py'...\n"}
+[76.337623] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_detection.py\n'}
+[76.338027] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_tracking.py\n'}
+[76.343403] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/race3_multi_tracker.py\n'}
+[76.343789] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/dummy_pp_node.py\n'}
+[76.343934] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/path_plotter.py\n'}
+[76.344061] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/spliner.py\n'}
+[76.344182] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/state_machine.py\n'}
+[76.344296] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/controller.py\n'}
+[76.344405] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/centerline-logger.py\n'}
+[76.344513] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/traj_file_generator.py\n'}
+[76.344618] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/sector-plotter.py\n'}
+[76.344724] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//config\n'}
+[76.344830] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//config/r3.params.yaml\n'}
+[76.344936] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch\n'}
+[76.345043] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.oo.launch.py\n'}
+[76.345149] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.launch.py\n'}
+[76.345253] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.c.launch.py\n'}
+[76.345356] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.ss.launch.py\n'}
+[76.345462] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/ament_index/resource_index/package_run_dependencies/f1tenth_icra_race\n'}
+[76.345568] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/ament_index/resource_index/parent_prefix_path/f1tenth_icra_race\n'}
+[76.345673] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/ament_prefix_path.sh\n'}
+[76.345777] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/ament_prefix_path.dsv\n'}
+[76.345883] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/path.sh\n'}
+[76.346022] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/path.dsv\n'}
+[76.346143] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.bash\n'}
+[76.346251] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.sh\n'}
+[76.346356] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.zsh\n'}
+[76.346459] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.dsv\n'}
+[76.346990] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.dsv\n'}
+[76.347735] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/ament_index/resource_index/packages/f1tenth_icra_race\n'}
+[76.348356] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/cmake/f1tenth_icra_raceConfig.cmake\n'}
+[76.351311] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/cmake/f1tenth_icra_raceConfig-version.cmake\n'}
+[76.351639] (f1tenth_icra_race) StdoutLine: {'line': b'-- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.xml\n'}
+[76.354486] (f1tenth_icra_race) CommandEnded: {'returncode': 0}
+[76.379420] (-) TimerEvent: {}
+[76.388567] (f1tenth_icra_race) JobEnded: {'identifier': 'f1tenth_icra_race', 'rc': 0}
+[76.389788] (-) EventReactorShutdown: {}

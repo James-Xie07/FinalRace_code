@@ -1,0 +1,104 @@
+[0.022s] Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race': AMENT_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nvidia/race3_ws/build/f1tenth_icra_race -- -j6 -l6
+[0.140s] [ 50%] Built target frenet_conversion
+[0.154s] [ 50%] Built target ament_cmake_python_copy_modules_setup
+[0.155s] [ 50%] Built target ament_cmake_python_copy_modules
+[0.211s] [100%] Built target opponent_detection_node_cpp
+[0.726s] running egg_info
+[0.783s] writing modules.egg-info/PKG-INFO
+[0.784s] writing dependency_links to modules.egg-info/dependency_links.txt
+[0.784s] writing top-level names to modules.egg-info/top_level.txt
+[0.948s] reading manifest file 'modules.egg-info/SOURCES.txt'
+[0.950s] writing manifest file 'modules.egg-info/SOURCES.txt'
+[1.049s] [100%] Built target ament_cmake_python_build_modules_egg
+[1.077s] Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race' returned '0': AMENT_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nvidia/race3_ws/build/f1tenth_icra_race -- -j6 -l6
+[1.097s] Invoking command in '/home/nvidia/race3_ws/build/f1tenth_icra_race': AMENT_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nvidia/race3_ws/build/f1tenth_icra_race
+[1.114s] -- Install configuration: ""
+[1.114s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race
+[1.114s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race/f1tenth_icra_race
+[1.114s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race/f1tenth_icra_race/opponent_detection.h
+[1.115s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/include/f1tenth_icra_race/f1tenth_icra_race/frenet_conversion.h
+[1.115s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_detection_node_cpp
+[1.115s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/libfrenet_conversion.a
+[1.116s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/pythonpath.sh
+[1.116s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/pythonpath.dsv
+[1.116s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info
+[1.116s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.119s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/PKG-INFO
+[1.119s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.119s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules-0.0.0-py3.12.egg-info/top_level.txt
+[1.119s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v12.py
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v3.py
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/__init__.py
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_4.py
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/scan_align.py
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1.py
+[1.120s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_11.py
+[1.120s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/frenet_conversion.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_10.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/pure_pursuit.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_8.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_6.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_tuned.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/frenet_avoid_core.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v4.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v6.py
+[1.121s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_5.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v15.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v10.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v7.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v2.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v17.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v9.py
+[1.122s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v13.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/state_helpers.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v2.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_7.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_3.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v3.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/utils.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v4.py
+[1.123s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_9.py
+[1.124s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v14.py
+[1.124s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v1.py
+[1.124s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_levine2_v1.py
+[1.124s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v16.py
+[1.124s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_final1_v5.py
+[1.124s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_v8.py
+[1.200s] Listing '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules'...
+[1.200s] Compiling '/home/nvidia/race3_ws/install/f1tenth_icra_race/lib/python3.12/site-packages/modules/sectors_bodek_strike_11.py'...
+[1.218s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_detection.py
+[1.218s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/opponent_tracking.py
+[1.218s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/race3_multi_tracker.py
+[1.218s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/dummy_pp_node.py
+[1.218s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/path_plotter.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/spliner.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/frenet_avoid.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/state_machine.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/controller.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/centerline-logger.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/traj_file_generator.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/lib/f1tenth_icra_race/sector-plotter.py
+[1.219s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//config
+[1.220s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//config/r3.params.yaml
+[1.220s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch
+[1.220s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.oo.launch.py
+[1.220s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.launch.py
+[1.220s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.c.launch.py
+[1.220s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race//launch/r3.ss.launch.py
+[1.221s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/ament_index/resource_index/package_run_dependencies/f1tenth_icra_race
+[1.221s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/ament_index/resource_index/parent_prefix_path/f1tenth_icra_race
+[1.221s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/ament_prefix_path.sh
+[1.221s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/ament_prefix_path.dsv
+[1.222s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/path.sh
+[1.222s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/environment/path.dsv
+[1.222s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.bash
+[1.224s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.sh
+[1.225s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.zsh
+[1.225s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/local_setup.dsv
+[1.225s] -- Installing: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.dsv
+[1.225s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/ament_index/resource_index/packages/f1tenth_icra_race
+[1.226s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/cmake/f1tenth_icra_raceConfig.cmake
+[1.226s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/cmake/f1tenth_icra_raceConfig-version.cmake
+[1.226s] -- Up-to-date: /home/nvidia/race3_ws/install/f1tenth_icra_race/share/f1tenth_icra_race/package.xml
+[1.226s] Invoked command in '/home/nvidia/race3_ws/build/f1tenth_icra_race' returned '0': AMENT_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvidia/race3_ws/install/f1tenth_icra_race_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nvidia/race3_ws/build/f1tenth_icra_race

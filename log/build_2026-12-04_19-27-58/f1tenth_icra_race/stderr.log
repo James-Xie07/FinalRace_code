@@ -1,0 +1,6 @@
+/home/nvidia/race3_ws/src/f1tenth-icra-race/src/opponent_detection_node.cpp: In constructor ‘OpponentDetection::OpponentDetection()’:
+/home/nvidia/race3_ws/src/f1tenth-icra-race/src/opponent_detection_node.cpp:177:29: warning: comparison of integer expressions of different signedness: ‘std::vector<double, std::allocator<double> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  177 |         if (waypoint.size() <= std::max({columns["x_m"], columns["y_m"], columns["psi_racetraj_rad"],
+      |             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  178 |                                          columns["s_racetraj_m"], columns["width_right_m"], columns["width_left_m"]}))
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
