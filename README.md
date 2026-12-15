@@ -1,6 +1,6 @@
 # F1TENTH Final Race | Team 7
 
-University of Pennsylvania · ESE 6150 · ROS 2 Jazzy
+University of Pennsylvania · ESE 6150
 
 | Team member | GitHub |
 | --- | --- |
@@ -23,7 +23,7 @@ When a car blocks our line, the [Frenet planner](src/f1tenth_race/modules/frenet
 
 Our strongest sections were the W-shaped turns at the top of the track and the S-bend. The racing line let us link those turns smoothly, and **we completed an overtake there during practice**.
 
-**We did not complete an overtake in the final race.** The car slid wide as it exited the hairpin and oscillated slightly from side to side on the straights. Both problems led to frequent wall contact.
+**We did not complete an overtake in the final race.** The car slid wide as it exited the hairpin and oscillated slightly from side to side on the straight. Both problems led to frequent wall contact.
 
 During tuning, we adjusted waypoint speeds and lookahead distance. We also added steering damping and predicted the car's pose a short time ahead to account for steering delay. These adjustments did not fully resolve the oscillations.
 
