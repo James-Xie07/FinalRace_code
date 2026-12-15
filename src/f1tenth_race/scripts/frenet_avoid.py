@@ -1,16 +1,7 @@
 #!/usr/bin/env python3
-"""STATIC_AVOID planner: the team's Frenet sampling planner (modules/frenet_avoid_core.py, from the car's
-mpc_node_v3_frenet.py) running on the f1tenth_race stack's raceline.
-
-Every cycle: LiDAR returns that are not on a map wall are obstacles; 25 quintic candidates d(s) around the
-raceline are checked with a 5-disc car body against the wall distance field and the obstacle points; the
-cheapest free one (or, if all are blocked, the one that stays free longest, with a stop / creep speed) is
-published as local waypoints on /planner/static_avoid/wpnts. The state machine uses them in STATIC_AVOID and
-the controller's pure pursuit follows them (no MPC here).
-"""
+"""Sample paths around LiDAR obstacles and predicted tracks for STATIC_AVOID."""
 import math
 import os
-import sys
 
 import numpy as np
 import rclpy

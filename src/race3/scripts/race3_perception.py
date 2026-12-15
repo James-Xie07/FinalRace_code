@@ -1,12 +1,10 @@
-"""Opponent detection (LiDAR), tracking (constant-velocity Kalman filter) and Frenet prediction."""
+"""LiDAR clustering and constant-velocity Kalman tracking."""
 import math
 
 import numpy as np
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 from scipy.spatial import cKDTree
-
-from race3_common import BODY_CENTER
 
 
 def detect(points, ego_xy, grid, wall_gap=0.20, max_range=15.0, link=0.30, min_pts=3, max_extent=0.9,
@@ -87,9 +85,8 @@ class Track:
 
 
 class OpponentTracker:
-    def __init__(self, raceline, grid, q_acc=4.0, r_meas=0.08, gate=0.9, confirm_hits=3, drop_after=0.5,
+    def __init__(self, q_acc=4.0, r_meas=0.08, gate=0.9, confirm_hits=3, drop_after=0.5,
                  max_speed=9.0):
-        self.rl, self.grid = raceline, grid
         self.q_acc, self.r_meas, self.gate = q_acc, r_meas, gate
         self.confirm_hits, self.drop_after, self.max_speed = confirm_hits, drop_after, max_speed
         self.tracks = []
@@ -129,38 +126,5 @@ class OpponentTracker:
             if sp > self.max_speed:
                 tr.x[2:] *= self.max_speed / sp
 
-    def set_ground_truth(self, states, t):
-        """Simulation only: states = list of (x, y, yaw, speed) of opponent rear axles."""
-        self.tracks = []
-        for x, y, yaw, v in states:
-            tr = Track((x + BODY_CENTER * math.cos(yaw), y + BODY_CENTER * math.sin(yaw)), t)
-            tr.x[2:] = v * math.cos(yaw), v * math.sin(yaw)
-            tr.hits = self.confirm_hits
-            self.tracks.append(tr)
-
     def confirmed(self):
         return [tr for tr in self.tracks if tr.hits >= self.confirm_hits]
-
-    def predict(self, t_now, H1, dt, d_rate_time=0.5):
-        """Predicted rear-axle poses of confirmed tracks: xy (N, H1, 2), yaw (N, H1).
-
-        Each opponent keeps its speed along the raceline and drifts sideways for at most
-        `d_rate_time` s, staying inside the corridor. Positions follow the raceline's curvature.
-        """
-        trs = self.confirmed()
-        if not trs:
-            return np.empty((0, H1, 2)), np.empty((0, H1))
-        tt = np.arange(H1) * dt
-        xy0 = np.array([tr.x[:2] + tr.x[2:] * (t_now - tr.t) for tr in trs])
-        vel = np.array([tr.x[2:] for tr in trs])
-        s0, d0 = self.rl.locate(xy0)
-        i = self.rl.index(s0)
-        vs = np.maximum(np.sum(vel * self.rl.tangent[i], 1), 0.0)
-        vd = np.sum(vel * self.rl.normal[i], 1)
-        s = s0[:, None] + vs[:, None] * tt
-        d = d0[:, None] + vd[:, None] * np.minimum(tt, d_rate_time)
-        j = self.rl.index(s)
-        d = np.clip(d, np.minimum(self.grid.d_right[j], d0[:, None]), np.maximum(self.grid.d_left[j], d0[:, None]))
-        centre, yaw = self.rl.point(s, d)
-        rear = centre - BODY_CENTER * np.stack((np.cos(yaw), np.sin(yaw)), -1)
-        return rear, yaw

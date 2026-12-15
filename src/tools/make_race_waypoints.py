@@ -1,4 +1,4 @@
-"""Convert an x,y,yaw,v raceline (e.g. final1.csv) + map into the f1tenth_race waypoint format
+"""Convert an x,y,yaw,v raceline (e.g. bodek_strike_9.csv) + map into the f1tenth_race waypoint format
 (x; y; width_right; width_left; psi; s; kappa; vx) and generate its sector speed/lookahead tables.
 
 python3 make_race_waypoints.py RACELINE.csv MAP.yaml OUT.csv SECTORS.py [speed_scale] [a_lat_max]
@@ -7,13 +7,13 @@ import sys
 import numpy as np
 import yaml
 from PIL import Image
-from scipy import ndimage
+from pathlib import Path
 
 rl_file, map_yaml, out_csv, out_py = sys.argv[1:5]
 scale = float(sys.argv[5]) if len(sys.argv) > 5 else 1.0
 a_lat = float(sys.argv[6]) if len(sys.argv) > 6 else 99.0
 m = yaml.safe_load(open(map_yaml))
-img = np.array(Image.open(map_yaml.rsplit('/', 1)[0] + '/' + m['image']).convert('L'))[::-1]
+img = np.array(Image.open(Path(map_yaml).parent / m['image']).convert('L'))[::-1]
 res, (ox, oy) = m['resolution'], m['origin'][:2]
 free = img >= 250                                     # unknown counts as wall
 wp = np.loadtxt(rl_file, delimiter=',')

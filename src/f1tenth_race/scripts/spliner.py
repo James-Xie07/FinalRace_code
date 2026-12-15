@@ -8,20 +8,14 @@ from rclpy.qos import (
     ReliabilityPolicy,
     QoSHistoryPolicy,
 )
-from rcl_interfaces.msg import FloatingPointRange, ParameterDescriptor, SetParametersResult, ParameterType
-from rclpy.parameter import Parameter
 from f1tenth_race_msgs.msg import ObstacleArray, ObstacleMsg, OTWpntArray, WpntArray, Wpnt
-from geometry_msgs.msg import PointStamped
-from tf_transformations import quaternion_from_euler
-from tf_transformations import euler_from_quaternion
+from modules.utils import euler_from_quaternion
 from nav_msgs.msg import Odometry
-from std_msgs.msg import Float32
 from visualization_msgs.msg import Marker, MarkerArray
 
 import os
 import numpy as np
-import time
-from typing import List, Any, Tuple
+from typing import List, Tuple
 from scipy.interpolate import InterpolatedUnivariateSpline as Spline
 from modules.frenet_conversion import FrenetConverter
 from modules import utils
@@ -64,7 +58,7 @@ class SplineNode(Node):
             OTWpntArray, '/planner/avoidance/otwpnts', qos)
 
         # Read waypoint file from parameter
-        self.declare_parameter("waypoint_file", "/home/vaithak/Downloads/UPenn/F1Tenth/sim_ws/src/f1tenth_race/waypoints/levine-practise-lane-optimal.csv")
+        self.declare_parameter("waypoint_file", "")
         waypoint_file = self.get_parameter("waypoint_file").get_parameter_value().string_value
 
         self.waypoints = np.genfromtxt(waypoint_file, delimiter=';', skip_header=1)
@@ -81,7 +75,7 @@ class SplineNode(Node):
         self.wpnts_s_array = self.waypoints[:, waypoint_cols['s_racetraj_m']]
         self.gb_max_idx = len(self.wpnts_s_array)
         self.kappa_array = self.waypoints[:, waypoint_cols['kappa_racetraj_radpm']]
-        
+
         self.track_length = float(self.wpnts_s_array[-1])
 
         # Initialize the converter
@@ -93,7 +87,7 @@ class SplineNode(Node):
 
         self.create_subscription(
             ObstacleArray, '/perception/obstacles', self.obs_cb, QoSProfile(depth=10))
-        
+
         if self.is_sim:
             self.pose_sub = self.create_subscription(
                 Odometry,
@@ -106,7 +100,7 @@ class SplineNode(Node):
                 '/pf/pose/odom',
                 self.pose_callback,
                 qos)
-            
+
         self.car_global_x = None
         self.car_global_y = None
         self.car_global_yaw = None
@@ -116,8 +110,8 @@ class SplineNode(Node):
         self.car_vd = None
         self.obstacles = None
 
-            
-        # race3 final_track (narrow, a corner every ~5 m): short splines that stay within one corner.
+
+        # Keep each avoidance spline within one corner.
         # Originally -4/-3/-1.5 and 2/3/4 m, stretched up to x1.5 (speed) and x1.75 (outside) -> ~20 m.
         self.pre_apex_0 = -2.5
         self.pre_apex_1 = -1.8
@@ -252,7 +246,7 @@ class SplineNode(Node):
         """
         Predicts the movement of an obstacle based on the current state and mode.
 
-        TODO: opponent prediction should be completely isolated for added modularity       
+        TODO: opponent prediction should be completely isolated for added modularity
 
         Args:
             obs (Obstacle): The obstacle to predict the movement for.
@@ -328,7 +322,6 @@ class SplineNode(Node):
                 if candidate_d_apex_right > 0:
                     candidate_d_apex_right = 0
                 return "right", candidate_d_apex_right
-
 
 
     def do_spline(self, obstacles: ObstacleArray) -> Tuple[WpntArray, MarkerArray]:
@@ -549,7 +542,7 @@ class SplineNode(Node):
             if dist_in_front < self.lookahead:
                 close_obs.append(obs)
         return close_obs
-    
+
     def _check_ot_side_possible(self, more_space) -> bool:
         # TODO make rosparam for cur_d threshold
         if abs(self.car_d) > 4.9 and more_space != self.last_ot_side:
@@ -607,7 +600,7 @@ class SplineNode(Node):
         wpnt.d_m = float(d)
         wpnt.vx_mps = float(v)
         return wpnt
-    
+
 
 def main(args=None):
     rclpy.init(args=args)
@@ -619,20 +612,3 @@ def main(args=None):
 
 if __name__ == "__main__":
     main()
-    
-
-
-
-
-
-            
-        
-
-        
-
-
-
-        
-
-
-

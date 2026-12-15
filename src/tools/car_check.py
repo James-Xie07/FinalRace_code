@@ -26,10 +26,10 @@ from rclpy.node import Node
 from scipy import ndimage
 from sensor_msgs.msg import LaserScan
 
-HOME = os.path.expanduser('~')
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument('--map', default=f'{HOME}/race3_ws/src/race3/maps/final_track_slam.yaml')
-ap.add_argument('--raceline', default=f'{HOME}/race3_ws/src/race3/waypoints/final1_v6.csv')
+ap.add_argument('--map', default=f'{ROOT}/race3/maps/bodek_obs.yaml')
+ap.add_argument('--raceline', default=f'{ROOT}/race3/waypoints/bodek_strike_9.csv')
 ap.add_argument('--odom', default='/pf/pose/odom')
 ap.add_argument('--lidar_x', type=float, default=0.27)
 ap.add_argument('--secs', type=float, default=4.0)

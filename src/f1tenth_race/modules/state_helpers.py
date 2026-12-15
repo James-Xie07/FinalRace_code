@@ -2,8 +2,8 @@ import enum
 from .utils import find_closest_index
 
 class StateType(enum.Enum):
-    GB_TRACK = 'GB_TRACK' 
-    TRAILING = 'TRAILING' 
+    GB_TRACK = 'GB_TRACK'
+    TRAILING = 'TRAILING'
     OVERTAKE = 'OVERTAKE'
     STATIC_AVOID = 'STATIC_AVOID'   # parked obstacle ahead: follow the Frenet sampling planner (frenet_avoid.py)
 
@@ -15,7 +15,7 @@ def string_to_state_type(state_string: str) -> StateType:
         return StateType[state_string]
     except KeyError:
         return None
-    
+
 def state_type_to_string(state_type: StateType) -> str:
     """
     Converts a StateType enum to a string.
@@ -28,7 +28,7 @@ def state_type_to_string(state_type: StateType) -> str:
 def DefaultStateLogic(state_machine):
     """
     This is a global state that incorporates the other states
-    """ 
+    """
     # Convert above to if statements
     if state_machine.state == StateType.GB_TRACK:
         return GlobalTracking(state_machine)
@@ -57,17 +57,9 @@ def GlobalTracking(state_machine):
     return [state_machine.glb_wpnts[(s_idx + i)%state_machine.num_glb_wpnts] for i in range(state_machine.n_loc_wpnts)]
 
 def Trailing(state_machine):
-    # This allows us to trail on the last valid spline if necessary
-    curr_s = state_machine.car_s
-    s_idx = find_closest_index(state_machine.wpnts_s_array, curr_s)
-    # ... but never inside a no-overtaking zone (sharp corners): there the stale spline steers into the walls
-    # race3: always trail on the raceline. A stale spline was wall-checked for an earlier opponent position
-    # and steered the car into the inside wall of the hairpins.
-    if False and state_machine.last_valid_avoidance_wpnts is not None and state_machine._check_ot_sector:
-        spline_wpts = state_machine.get_spline_wpts()
-        return [spline_wpts[(s_idx + i)%state_machine.num_glb_wpnts] for i in range(state_machine.n_loc_wpnts)]
-    else:
-        return [state_machine.glb_wpnts[(s_idx + i)%state_machine.num_glb_wpnts] for i in range(state_machine.n_loc_wpnts)]
+    # Keep following the racing line while the controller adjusts the gap.
+    return GlobalTracking(state_machine)
+
 
 def Overtaking(state_machine):
     spline_wpts = state_machine.get_spline_wpts()
@@ -78,7 +70,7 @@ def Overtaking(state_machine):
 # ------------------ State transitions ----------------------
 def dummy_transition(state_machine)->str:
     return StateType.GB_TRACK
-        
+
 def timetrials_transition(state_machine)->str:
     return StateType.GB_TRACK
 
@@ -149,9 +141,6 @@ def SplineOvertakingTransition(state_machine) -> StateType:
         return StateType.TRAILING
     if in_ot_sector and o_free and spline_valid:
         return StateType.OVERTAKE
-    # If spline becomes unvalid while overtaking, we trail
-    elif in_ot_sector and not spline_valid and not o_free:
-        return StateType.TRAILING
     # go to GB_TRACK if not in ot_sector and the GB is free
     elif not in_ot_sector and state_machine._check_gbfree:
         return StateType.GB_TRACK

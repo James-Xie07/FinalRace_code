@@ -3,20 +3,15 @@
 <package format="3">
   <name>race3</name>
   <version>0.1.0</version>
-  <description>Race 3: multi-modal MPPI with opponent tracking/prediction for multi-car racing on the final track</description>
+  <description>Track maps, racing lines and LiDAR perception for the course car.</description>
   <maintainer email="team7@example.com">Team 7</maintainer>
   <license>MIT</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
-  <depend>rclpy</depend>
-  <depend>nav_msgs</depend>
-  <depend>sensor_msgs</depend>
-  <depend>std_msgs</depend>
-  <depend>geometry_msgs</depend>
-  <depend>ackermann_msgs</depend>
-  <depend>visualization_msgs</depend>
-  <depend>ament_index_python</depend>
-  <exec_depend>ros2launch</exec_depend>
-  <!-- pip: jax, scipy, numpy, pyyaml, pillow -->
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-pil</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
   <export>
     <build_type>ament_cmake</build_type>
   </export>

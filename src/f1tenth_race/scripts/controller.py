@@ -9,7 +9,7 @@ from sensor_msgs.msg import LaserScan
 from f1tenth_race_msgs.msg import WpntArray, ObstacleArray
 from std_msgs.msg import String
 from geometry_msgs.msg import Point
-from visualization_msgs.msg import Marker, MarkerArray
+from visualization_msgs.msg import Marker
 from ackermann_msgs.msg import AckermannDriveStamped
 
 import math
@@ -17,13 +17,13 @@ import numpy as np
 from modules.pure_pursuit import PP_Controller
 from modules import utils
 from modules.frenet_conversion import FrenetConverter
-from tf_transformations import euler_from_quaternion
+from modules.utils import euler_from_quaternion
 
 
 class ControllerNode(Node):
     def __init__(self):
         super().__init__('controller')
-        self.declare_parameter("waypoint_file", "/home/vaithak/Downloads/UPenn/F1Tenth/sim_ws/src/f1tenth_race/waypoints/levine-practise-lane-optimal.csv")
+        self.declare_parameter("waypoint_file", "")
 
         # Load local waypoint CSV file for reference track
         waypoint_file = self.get_parameter("waypoint_file").get_parameter_value().string_value
@@ -140,12 +140,8 @@ class ControllerNode(Node):
         # Pure Pursuit Controller
         self.declare_parameter('t_clip_min', 1.0)
         self.declare_parameter('t_clip_max', 7.0)
-        self.declare_parameter('q_l1', -0.65)
-        self.declare_parameter('m_l1', 0.65)
         self.declare_parameter('speed_lookahead', 0.1)
         self.declare_parameter('lat_err_coeff', 0.25)
-        self.declare_parameter('start_scale_speed', 0.5)
-        self.declare_parameter('speed_lookahead_for_steer', 0.1)
         # race3: 'waypoints' = speed from the (local) waypoints, i.e. the raceline speed profile or the evasion
         # spline speed; 'sectors' = original per-sector table. la_gain/la_offset: lookahead = offset + gain * v_ref
         # (0 gain = original per-sector lookahead table).
@@ -173,13 +169,8 @@ class ControllerNode(Node):
         self.pure_pursuit_control = PP_Controller(
             self.get_parameter('t_clip_min').value,
             self.get_parameter('t_clip_max').value,
-            self.get_parameter('m_l1').value,
-            self.get_parameter('q_l1').value,
             self.get_parameter('speed_lookahead').value,
             self.get_parameter('lat_err_coeff').value,
-            # BUG FIX: start_scale_speed used to be passed here although PP_Controller has no such argument, which
-            # shifted every later argument by one (trailing gap = 0.1 m, wheelbase = trailing_d_gain = 0.5 m).
-            self.get_parameter('speed_lookahead_for_steer').value,
             self.get_parameter('trailing_gap').value,
             self.get_parameter('trailing_p_gain').value,
             self.get_parameter('trailing_d_gain').value

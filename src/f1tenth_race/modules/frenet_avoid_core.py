@@ -1,49 +1,24 @@
-"""Frenet sampling planner from the team's real-car MPC node (~/f1tenth_ws/src/mpc-node/mpc/scripts/
-mpc_node_v3_frenet.py on the car, 2026-11-21), without the MPC / ROS parts: Config, RacePath, WallField,
-FrenetPlanner. Used by frenet_avoid.py for the STATIC_AVOID state (parked obstacles).
-Only change: plan() also returns the chosen candidate path (path_xy, path_yaw, path_speed, path_arc).
-"""
-from collections import deque
-from dataclasses import dataclass, fields
-from pathlib import Path
-from threading import RLock
+"""Frenet sampling planner for the car's STATIC_AVOID state."""
+from dataclasses import dataclass
 import math
-import time
 
 import numpy as np
 from scipy.interpolate import CubicSpline
 from scipy.ndimage import distance_transform_edt, map_coordinates, uniform_filter1d
-from scipy.sparse import block_diag, csc_matrix
 from scipy.spatial import cKDTree
-
 
 
 def wrap_angle(angle):
     return np.arctan2(np.sin(angle), np.cos(angle))
 
 
-# ======================================================================================
-# Settings. Every scalar here is also a ROS parameter of the same name, so a value can be
-# changed at launch with `-p name:=value` without editing the file.
-# ======================================================================================
 @dataclass
 class Config:
-    # ---- MPC (same formulation as the lab MPC: z = [x, y, v, yaw], u = [accel, steer]) ----
-    horizon: int = 10              # steps; 10 steps * 0.1 s = 1 s
-    dt: float = 0.1                # step length [s]
     wheelbase: float = 0.46        # effective wheelbase [m] (0.33 is the geometric one, used in sim)
     max_steer: float = 0.4189      # steering lock [rad]
-    max_steer_rate: float = math.pi  # [rad/s]
     max_speed: float = 6.0         # [m/s]
     max_accel: float = 4.0         # [m/s^2]
     max_brake: float = 2.0         # positive deceleration limit [m/s^2]
-    q_xy: float = 13.5             # tracking weight on x and y
-    q_speed: float = 5.5           # tracking weight on speed
-    q_yaw: float = 13.0            # tracking weight on yaw
-    r_accel: float = 0.05          # input cost, acceleration
-    r_steer: float = 0.4           # input cost, steering angle (the lab value of 100 under-steers in hairpins)
-    rd_accel: float = 1.0         # input-change cost, acceleration
-    rd_steer: float = 8.0          # input-change cost, steering angle
 
     # ---- speed profile along the raceline ----
     v_min: float = 1.5             # never plan slower than this on the raceline [m/s]
@@ -54,8 +29,6 @@ class Config:
     car_half_width: float = 0.155  # the width the raceline was optimised for (0.31 m car)
     body_center_offset: float = 0.1651  # body centre ahead of the rear axle
     lidar_offset_x: float = 0.27   # LiDAR ahead of the rear axle [m]
-    lidar_offset_y: float = 0.0
-    lidar_yaw: float = 0.0
 
     # ---- Frenet planner ----
     num_candidates: int = 25       # quintic candidates, evenly spread over +-max_offset
@@ -93,86 +66,20 @@ class Config:
                                    # (12-05 sim: nose-in 7 cm from a parked car every forward path got closer within
                                    # 15 cm, all 25 were blocked and the car never moved again; > 0 lets it steer away)
 
-    # ---- timing and safety (used by the ROS node) ----
-    control_period: float = 0.05
-    latency: float = 0.25          # command-to-pose delay measured on the car [s]
-    latency_dynamic: bool = True   # also add pose age and compute time to the latency
-    latency_dynamic_max: float = 0.4
-    speed_lead: float = 0.2        # speed command = v + a * lead (accelerating)
-    brake_lead: float = 0.2        # same when braking; the VESC brakes gently
-    fallback_decel: float = 1.5
-    odom_timeout: float = 0.5
-    scan_timeout: float = 0.3
-    max_raceline_error: float = 3.0
-    vesc_timeout: float = 0.3
-
     def __post_init__(self):
-        if self.horizon < 2 or self.num_candidates < 3 or self.n_discs < 1:
-            raise ValueError('horizon >= 2, num_candidates >= 3 and n_discs >= 1 are required')
+        if self.num_candidates < 3 or self.n_discs < 1:
+            raise ValueError('num_candidates >= 3 and n_discs >= 1 are required')
         if self.max_steer > 0.4189:
             raise ValueError('max_steer must not exceed the car limit of 0.4189 rad')
-        positive = (self.dt, self.wheelbase, self.max_steer, self.max_steer_rate, self.max_speed,
+        positive = (self.wheelbase, self.max_steer, self.max_speed,
                     self.max_accel, self.max_brake, self.max_lateral_accel, self.car_length,
                     self.car_half_width, self.max_offset, self.converge_time, self.converge_min,
                     self.converge_max, self.plan_time, self.plan_min, self.return_length,
-                    self.plan_max, self.sample_step, self.obstacle_pref, self.wall_pref,
-                    self.control_period)
+                    self.plan_max, self.sample_step, self.obstacle_pref, self.wall_pref)
         if not all(np.isfinite(v) and v > 0 for v in positive):
             raise ValueError('limits, lengths and times must be positive and finite')
-        if self.control_period > self.dt:
-            raise ValueError('control_period must not exceed dt')
 
 
-# ======================================================================================
-# Vehicle model
-# ======================================================================================
-def bicycle_step(state, control, dt, wheelbase):
-    """One midpoint step of the kinematic bicycle model. state = [x, y, v, yaw]."""
-    x, y, v, yaw = state
-    a, delta = control
-    v_mid = v + 0.5 * dt * a
-    turn = math.tan(delta) / wheelbase
-    yaw_mid = yaw + 0.5 * dt * v_mid * turn
-    return np.array([x + dt * v_mid * math.cos(yaw_mid),
-                     y + dt * v_mid * math.sin(yaw_mid),
-                     v + dt * a,
-                     yaw + dt * v_mid * turn])
-
-
-# Entries of the 4x4 A and 4x2 B matrices that are not always zero. The QP keeps this layout fixed
-# and only the values change from cycle to cycle, so CVXPY never has to rebuild the problem.
-A_PATTERN = [(0, 0), (1, 1), (2, 2), (3, 3), (0, 2), (0, 3), (1, 2), (1, 3), (3, 2)]
-B_PATTERN = [(0, 0), (1, 0), (2, 0), (3, 0), (0, 1), (1, 1), (3, 1)]
-
-
-def model_matrices(state, control, dt, wheelbase):
-    """Linearization of bicycle_step around (state, control): z+ = A z + B u + C."""
-    _, _, v, yaw = state
-    accel, delta = control
-    A, B = np.eye(4), np.zeros((4, 2))
-    speed = v + 0.5 * dt * accel
-    turn = math.tan(delta) / wheelbase
-    yaw_mid = yaw + 0.5 * dt * speed * turn
-    cosine, sine = math.cos(yaw_mid), math.sin(yaw_mid)
-    yaw_v = 0.5 * dt * turn
-    yaw_a = 0.25 * dt * dt * turn
-    yaw_delta = 0.5 * dt * speed / (wheelbase * math.cos(delta) ** 2)
-    A[0, 2], A[0, 3] = dt * (cosine - speed * sine * yaw_v), -dt * speed * sine
-    A[1, 2], A[1, 3] = dt * (sine + speed * cosine * yaw_v), dt * speed * cosine
-    A[3, 2] = dt * turn
-    B[0, 0] = dt * (0.5 * dt * cosine - speed * sine * yaw_a)
-    B[1, 0] = dt * (0.5 * dt * sine + speed * cosine * yaw_a)
-    B[0, 1], B[1, 1] = -dt * speed * sine * yaw_delta, dt * speed * cosine * yaw_delta
-    B[2, 0] = dt
-    B[3, 0] = 0.5 * dt * dt * turn
-    B[3, 1] = dt * speed / (wheelbase * math.cos(delta) ** 2)
-    C = bicycle_step(state, control, dt, wheelbase) - A @ state - B @ control
-    return A, B, C
-
-
-# ======================================================================================
-# Raceline in Frenet coordinates
-# ======================================================================================
 class RacePath:
     """Closed raceline from a CSV (x, y, ...), resampled evenly with a curvature-based speed profile."""
 
@@ -319,7 +226,7 @@ class FrenetPlanner:
         return wall, dist.min(axis=-1)
 
     def plan(self, state, walls, obstacle_tree, prev_target=0.0):
-        """Choose a path. Returns a dict with the MPC reference and diagnostics."""
+        """Choose a path. Return the chosen path, speed profile and clearance diagnostics."""
         c, path = self.cfg, self.path
         s0, d0 = path.locate(state[:2])
         start = path.at(np.array([s0]))
@@ -334,7 +241,7 @@ class FrenetPlanner:
         length = float(sigma[-1])
         g = path.at(s0 + sigma)
         # The path reaches its offset within L (about one second of travel) and then runs parallel to
-        # the raceline. A short convergence keeps the MPC reference close to the raceline, which is
+        # the raceline. A short convergence keeps the target path close to the raceline, which is
         # what tracks well in hairpins; the long tail is only there for the collision check.
         L = float(np.clip(max(v, 1.0) * c.converge_time, c.converge_min, min(c.converge_max, length)))
         M = np.array([[L ** 3, L ** 4, L ** 5], [3 * L ** 2, 4 * L ** 3, 5 * L ** 4], [6 * L, 12 * L ** 2, 20 * L ** 3]])
@@ -424,25 +331,9 @@ class FrenetPlanner:
             for j in range(n - 2, -1, -1):  # brake in time for every slow stretch ahead
                 speed[j] = min(speed[j], math.sqrt(speed[j + 1] ** 2 + 2 * c.max_brake * (arc_k[j + 1] - arc_k[j])))
 
-        # --- reference for the MPC: advance along the path at an acceleration-limited speed ---
-        reference = np.empty((4, c.horizon + 1))
-        travelled, now = 0.0, v
-        path_yaw = yaw[pick]
-        path_yaw = path_yaw + 2 * math.pi * np.round((state[3] - path_yaw[0]) / (2 * math.pi))
-        for k in range(c.horizon + 1):
-            reference[0, k] = np.interp(travelled, arc_k, xy[pick, :, 0])
-            reference[1, k] = np.interp(travelled, arc_k, xy[pick, :, 1])
-            target = float(np.interp(travelled, arc_k, speed))
-            reference[2, k] = target
-            reference[3, k] = np.interp(travelled, arc_k, path_yaw)
-            upcoming = now + np.clip(target - now, -c.max_brake * c.dt, c.max_accel * c.dt)
-            travelled += 0.5 * (now + upcoming) * c.dt
-            now = upcoming
         return dict(path_xy=xy[pick], path_yaw=yaw[pick], path_speed=speed, path_arc=arc_k,
-                    reference=reference, target=float(self.targets[pick]), pick=pick, blocked=blocked,
+                    target=float(self.targets[pick]), pick=pick, blocked=blocked,
                     valid=int(valid.sum()), turn_ok=int(turn_ok.sum()),
                     wall_gap=float(wall_gap[pick].min()), obstacle_gap=float(obstacle_gap[pick].min()),
                     free_arc=float(free_arc[pick]), s=s0, d=d0, length=length,
                     candidates_xy=xy, candidates_valid=valid)
-
-

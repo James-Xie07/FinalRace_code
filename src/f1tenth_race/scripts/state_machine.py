@@ -10,14 +10,12 @@ from rclpy.qos import (
     ReliabilityPolicy,
     QoSHistoryPolicy,
 )
-from scipy.spatial.transform import Rotation
 from std_msgs.msg import String
 from nav_msgs.msg import Odometry
-from geometry_msgs.msg import PoseStamped
 from f1tenth_race_msgs.msg import ObstacleArray, OTWpntArray, WpntArray, Wpnt
 from visualization_msgs.msg import Marker, MarkerArray
 from modules import utils, frenet_conversion, state_helpers
-from tf_transformations import euler_from_quaternion
+from modules.utils import euler_from_quaternion
 
 def normalize_s(s, track_length):
     return s % track_length
@@ -46,7 +44,7 @@ class StateMachine(Node):
 
         # Subscriptions
         # Read waypoint file from parameter
-        self.declare_parameter("waypoint_file", "/home/vaithak/Downloads/UPenn/F1Tenth/sim_ws/src/f1tenth_race/waypoints/levine-practise-lane-optimal.csv")
+        self.declare_parameter("waypoint_file", "")
         waypoint_file = self.get_parameter("waypoint_file").get_parameter_value().string_value
 
         self.waypoints = np.genfromtxt(waypoint_file, delimiter=';', skip_header=1)
@@ -135,7 +133,7 @@ class StateMachine(Node):
                 '/pf/pose/odom',
                 self.pose_callback,
                 qos)
-            
+
         self.create_subscription(
             ObstacleArray, '/perception/obstacles', self.obstacle_callback, qos
         )
@@ -168,7 +166,7 @@ class StateMachine(Node):
 
         # Declare parameters for state machine
         self.state_logic = state_helpers.DefaultStateLogic
-        
+
         self.declare_parameter("mode", "head_to_head")
         self.mode = self.get_parameter("mode").get_parameter_value().string_value
         if self.mode == "head_to_head":
@@ -219,7 +217,7 @@ class StateMachine(Node):
         else:
             self.obstacles = msg.obstacles
 
-    
+
     def static_wpnts_cb(self, msg):
         self.static_wpnts = msg
         self.static_wpnts_t = self.get_clock().now().nanoseconds * 1e-9
@@ -279,7 +277,7 @@ class StateMachine(Node):
     @property
     def _check_close_to_raceline(self) -> bool:
         return np.abs(self.car_d) < self.gb_ego_width_m  # [m]
-    
+
     @property
     def _check_ofree(self) -> bool:
         o_free = True
@@ -307,8 +305,8 @@ class StateMachine(Node):
                         break
         else:
             o_free = True
-        return o_free    
-    
+        return o_free
+
     @property
     def _check_gbfree(self) -> bool:
         gb_free = True
@@ -329,7 +327,7 @@ class StateMachine(Node):
                     break
 
         return gb_free
-    
+
     @property
     def _check_availability_spline_wpts(self) -> bool:
         if self.avoidance_wpnts is None:
@@ -346,7 +344,7 @@ class StateMachine(Node):
             # If the splines are valid update the last valid ones
             self.last_valid_avoidance_wpnts = self.avoidance_wpnts.wpnts.copy()
             return True
-        
+
     def get_spline_wpts(self) -> WpntArray:
         """
         Obtain the waypoints by fusing those obtained by spliner with the
@@ -377,7 +375,7 @@ class StateMachine(Node):
 
         # If the last valid points have been reset, then we just pass the global waypoints
         else:
-            self.get_logger().warn(f"No valid avoidance waypoints, passing global waypoints")
+            self.get_logger().warn("No valid avoidance waypoints, passing global waypoints")
             pass
 
         return spline_glob
@@ -439,7 +437,7 @@ class StateMachine(Node):
         loc_markers = MarkerArray()
         loc_wpnts = local_wpnts
 
-        # set stamp to now         
+        # set stamp to now
         loc_wpnts.header.stamp = self.get_clock().now().to_msg()
         loc_wpnts.header.frame_id = "map"
 

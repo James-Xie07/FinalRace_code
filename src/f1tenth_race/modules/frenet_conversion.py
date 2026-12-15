@@ -25,7 +25,7 @@ class FrenetConverter:
             dist = np.linalg.norm([wpnt_x - prev_wpnt_x, wpnt_y - prev_wpnt_y])
             prev_wpnt_x = wpnt_x
             prev_wpnt_y = wpnt_y
-            self.waypoints_s.append(self.waypoints_s[-1] + dist)        
+            self.waypoints_s.append(self.waypoints_s[-1] + dist)
         self.waypoints_s = np.array(self.waypoints_s)
         self.spline_x = CubicSpline(self.waypoints_s, self.waypoints_x)
         self.spline_y = CubicSpline(self.waypoints_s, self.waypoints_y)
@@ -49,16 +49,16 @@ class FrenetConverter:
         # Find closest waypoint
         closest_index = self.closest_index
         return self.waypoints_s[closest_index]
-    
+
     def get_frenet_velocities(self, vx, vy, theta) -> np.array:
         """
         Returns the Frenet velocities for the given Cartesian velocities.
-        
+
         Args:
             vx (float): x-velocity
             vy (float): y-velocity
             theta (float): orientation of the vehicle
-            
+
         Returns:
             np.array: [s_dot, d_dot] Frenet velocities
         """
@@ -67,17 +67,17 @@ class FrenetConverter:
         delta_psi = theta - self.waypoints_psi[self.closest_index]
         s_dot = vx * np.cos(delta_psi) - vy * np.sin(delta_psi)
         d_dot = vx * np.sin(delta_psi) + vy * np.cos(delta_psi)
-        
+
         return np.array([s_dot, d_dot])
 
     def get_closest_index(self, x, y) -> int:
         """
         Finds the index of the closest waypoint to the given point.
-        
+
         Args:
             x (float): x-coordinate of the point
             y (float): y-coordinate of the point
-            
+
         Returns:
             int: index of the closest waypoint
         """
@@ -93,13 +93,13 @@ class FrenetConverter:
         """
         Finds the s-coordinate of the given point, considering the perpendicular
         projection of the point on the track.
-        
+
         Args:
             x (float): x-coordinate of the point
             y (float): y-coordinate of the point
             s (float): estimated s-coordinate of the point
             eps_m (float): maximum error tolerance for the projection. Default is 0.01.
-        
+
         Returns:
             The s-coordinate of the point on the track.
         """
@@ -130,7 +130,7 @@ class FrenetConverter:
         x_vec = x - self.spline_x(s)
         y_vec = y - self.spline_y(s)
         point_to_track = np.array([x_vec, y_vec])
-        
+
         # check if the vectors are perpendicular
         # computes the projection of point_to_track on tangent
         proj = np.einsum('ij,ij->j', tangent, point_to_track)
@@ -138,7 +138,7 @@ class FrenetConverter:
         d = np.einsum('ij,ij->j', perps, point_to_track)
 
         # TODO commented out because of computational efficiency
-        # eps_m * point_to_track_norm is needed to make it scale invariant 
+        # eps_m * point_to_track_norm is needed to make it scale invariant
         # check_perpendicular becomes effectively cos(angle) <= eps_m
 
         # point_to_track_norm = np.linalg.norm(point_to_track, axis=0)
@@ -146,12 +146,12 @@ class FrenetConverter:
         check_perpendicular = None
 
         return check_perpendicular, proj, d
-    
+
     def get_derivative(self, s) -> np.array:
         """
-        Returns the derivative of the point corresponding to s on the chosen line. 
-        
-        Args: 
+        Returns the derivative of the point corresponding to s on the chosen line.
+
+        Args:
             s: parameter which is used to evaluate the spline
             line: argument used to choose the line. Can be 'int', 'mid', 'out'. Default is 'mid'.
 
@@ -161,18 +161,18 @@ class FrenetConverter:
         s = s%self.raceline_length
 
         der = [self.spline_x(s, 1), self.spline_y(s, 1)]
-        
+
         return der
-    
+
 
     def get_cartesian(self, s: float, d: float) -> np.array:
         """
         Convert Frenet coordinates to Cartesian coordinates
-        
+
         Args:
             s (float): longitudinal coordinate
             d (float): lateral coordinate
-            
+
         Returns:
             np.array: [x, y] Cartesian coordinates
         """
@@ -182,6 +182,5 @@ class FrenetConverter:
         psi = np.arctan2(psi[1], psi[0])
         x += d * np.cos(psi + np.pi / 2)
         y += d * np.sin(psi + np.pi / 2)
-        
+
         return np.array([x, y])
-    

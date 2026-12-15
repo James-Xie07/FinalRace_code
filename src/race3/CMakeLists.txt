@@ -1,13 +1,14 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.8)
 project(race3)
+
 find_package(ament_cmake REQUIRED)
-install(PROGRAMS
-  scripts/race3_mppi_node.py
-  scripts/opponent_pp.py
-  scripts/race_monitor.py
+
+# The multi-target tracker imports these helpers from the package prefix.
+install(FILES
   scripts/race3_common.py
-  scripts/race3_mppi_core.py
   scripts/race3_perception.py
-  DESTINATION lib/${PROJECT_NAME})
-install(DIRECTORY launch config maps waypoints DESTINATION share/${PROJECT_NAME})
+  DESTINATION lib/${PROJECT_NAME}
+)
+install(DIRECTORY maps waypoints DESTINATION share/${PROJECT_NAME})
+
 ament_package()

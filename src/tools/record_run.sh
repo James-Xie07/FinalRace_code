@@ -4,14 +4,14 @@
 #   bash ~/race3_ws/src/tools/record_run.sh [name]        # e.g. bodek_try1 ; Ctrl-C to stop
 #
 # Start it in its own terminal AFTER localization and the stack are up, BEFORE pressing the deadman.
-# Output: ~/race3_ws/runs/<date>_<name>/  (rosbag + copy of the params, env and the stack log if given)
-source ~/race3_ws/race3_env.sh >/dev/null 2>&1
-export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-7}
+# Output: ~/race3_ws/runs/<date>_<name>/  (rosbag, both profiles and active controller settings)
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+source "$ROOT/race3_env.sh" || exit 1
 NAME=${1:-run}
-OUT=~/race3_ws/runs/$(date +%m%d_%H%M%S)_$NAME
+OUT="$ROOT"/runs/$(date +%m%d_%H%M%S)_$NAME
 mkdir -p "$OUT"
-cp ~/race3_ws/src/tools/car_*.params.yaml "$OUT"/ 2>/dev/null
-{ echo "RACE_SECTORS=$RACE_SECTORS"; date; } > "$OUT/env.txt"
+cp "$ROOT"/src/tools/car_*.params.yaml "$OUT"/ 2>/dev/null
+{ date; ros2 param get /controller waypoint_file; ros2 param get /controller max_speed; } > "$OUT/env.txt"
 
 TOPICS=(
   /pf/pose/odom /odom /scan /tf /tf_static /initialpose          # localization + sensors

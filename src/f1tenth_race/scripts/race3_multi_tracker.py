@@ -1,14 +1,5 @@
 #!/usr/bin/env python3
-"""race3 drop-in replacement for opponent_detection_node_cpp + opponent_tracking.py.
-
-The original tracker follows a single opponent (the detection closest to the raceline), which jumps between
-cars when there are three. This node uses race3's LiDAR detector and multi-target constant-velocity Kalman
-tracker (race3_perception.py) and publishes every confirmed car as an ObstacleArray in this package's Frenet
-frame (the waypoint file), on both /perception/obstacles and /perception/detection/raw_obstacles.
-
-Order of the array: cars ahead in our lane first (nearest first), then the others by forward gap; the
-controller's trailing logic uses obstacles[0].
-"""
+"""Track multiple LiDAR targets and publish them in raceline coordinates."""
 import math
 import os
 import sys
@@ -36,11 +27,9 @@ HALF_LEN, HALF_WID, BODY_CENTER = 0.29, 0.155, 0.165
 class MultiTracker(Node):
     def __init__(self):
         super().__init__('race3_multi_tracker')
-        from ament_index_python.packages import get_package_share_directory
-        share = get_package_share_directory('race3')
         P = dict(waypoint_file='', is_sim=True,
-                 race3_raceline=os.path.join(share, 'waypoints', 'race3_raceline.csv'),
-                 map_yaml=os.path.join(share, 'maps', 'final_track.yaml'),
+                 race3_raceline='',
+                 map_yaml='',
                  lidar_offset_x=0.275, scan_period=0.04, rate=40.0, lane_width=0.45, plot_debug=True,
                  # phantom filter (real car 12-05: people beside the track and wall points behind a slightly off
                  # localization were reported as cars and stopped us in the corners). <=0 disables each test.
@@ -63,8 +52,8 @@ class MultiTracker(Node):
         self.track_length = float(self.wp_s[-1])
         self.conv = FrenetConverter(wp[:, col['x_ref_m']], wp[:, col['y_ref_m']], wp[:, col['psi_racetraj_rad']])
         self.rl = Raceline(g('race3_raceline'))
-        self.grid = TrackGrid.from_yaml(g('map_yaml'), self.rl)
-        self.tracker = OpponentTracker(self.rl, self.grid)
+        self.grid = TrackGrid.from_yaml(g('map_yaml'))
+        self.tracker = OpponentTracker()
         self.pose = None
         self.last_scan = -1.0
         odom = '/ego_racecar/odom' if g('is_sim') else '/pf/pose/odom'
