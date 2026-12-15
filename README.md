@@ -9,6 +9,10 @@ University of Pennsylvania · ESE 6150
 | Zhuohan Fang | [@TruAres](https://github.com/TruAres) |
 | Zhenbang Xie | [@James-Xie07](https://github.com/James-Xie07) |
 
+## Demo video
+
+[Watch Team 7’s F1TENTH demo on YouTube Shorts](https://youtube.com/shorts/EP5B0LYnraI?is=V5O2D8CSPx6bRN8Q)
+
 ## Racing strategy
 
 We tuned the racing line and target speeds together so the car could carry speed through linked turns and leave room to pass. On [Bodek](src/race3/waypoints/bodek_strike_9.csv), we slowed the car before tight turns and let it accelerate as the track opened up. Our [Pure Pursuit controller](src/f1tenth_race/modules/pure_pursuit.py) looks farther ahead as measured speed increases and reduces speed when the car drifts off the line. We refined our racing line offline by adjusting corner geometry, wall clearance, and speed profiles. We also experimented with different racing lines and sector-specific lookahead distances.
